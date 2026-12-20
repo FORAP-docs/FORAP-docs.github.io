@@ -1,638 +1,709 @@
 WEBVTT
-Kind: captions
-Language: en
 
-00:00:00.480 --> 00:00:08.480
-Welcome and thank you for taking the
-time to review FORAP. FORAP stands for
+00:00.861 --> 00:02.021
+Welcome.
 
-00:00:06.000 --> 00:00:12.800
-framework for organizing reusable and
-adaptable project-based learning
+00:02.031 --> 00:06.471
+This presentation introduces FORAP,
+the Framework for Organizing Reusable
 
-00:00:10.320 --> 00:00:16.880
-projects. It is designed specifically
-for computing education where
+00:06.481 --> 00:09.531
+and Adaptable Project-Based
+Learning Projects.
 
-00:00:14.639 --> 00:00:22.080
-project-based learning can be powerful,
-but where projects can also be difficult
+00:09.541 --> 00:12.611
+It is designed specifically
+for computing education,
 
-00:00:18.880 --> 00:00:26.800
-to design, adopt, adapt, and implement
-across different course contexts. The
+00:12.621 --> 00:16.311
+where project-based learning can be
+powerful, but where projects can also
 
-00:00:24.880 --> 00:00:30.400
-purpose of this short presentation is to
-give you a guided overview of the
+00:16.321 --> 00:19.391
+be difficult to design, adopt, adapt,
 
-00:00:28.480 --> 00:00:34.320
-framework before you review the full
-website and complete the questionnaire.
+00:19.401 --> 00:22.601
+and implement across
+different course contexts.
 
-00:00:32.640 --> 00:00:38.160
-The website is the main reference
-material. This presentation is only an
+00:22.611 --> 00:26.091
+FORAP primarily focuses on
+instructor-defined projects,
 
-00:00:36.559 --> 00:00:43.200
-entry point to help explain the
-motivation and structure of the framework
+00:26.101 --> 00:30.541
+where the learning objectives and project
+requirements are known in advance.
 
-00:00:40.239 --> 00:00:48.719
+00:30.551 --> 00:34.811
+This allows instructors to prepare
+the project materials, student support,
+
+00:34.821 --> 00:38.171
+and assessment resources ahead of time,
+while still allowing students
+
+00:38.181 --> 00:40.511
+to explore different solutions.
+
+00:40.521 --> 00:43.071
+We’ll look at the motivation
+and structure of the framework
+
+00:43.081 --> 00:45.091
 and how its parts fit together.
-Before looking at FORAP itself, it is useful
 
-00:00:46.160 --> 00:00:53.120
-to briefly situate it in project-based
-learning in computing.
+00:45.101 --> 00:48.781
+Before looking at FORAP itself,
+it is useful to briefly situate it
 
-00:00:50.879 --> 00:00:57.680
+00:48.791 --> 00:51.471
+in project-based learning in computing.
+
+00:51.481 --> 00:55.351
 In computing courses, project-based
 learning often asks students to work
 
-00:00:55.120 --> 00:01:02.800
-through realistic and meaningful project
-tasks. Depending on the project,
+00:55.361 --> 00:58.601
+through realistic
+and meaningful project tasks.
 
-00:01:00.160 --> 00:01:08.720
-students may need to plan, research,
-design, implement, test, debug,
+00:58.611 --> 01:03.281
+Depending on the project, students
+may need to plan, research, design,
 
-00:01:06.320 --> 00:01:13.040
-document, deploy, and present their
-work. They may also need to collaborate
+01:03.291 --> 01:08.551
+implement, test, debug, document,
+deploy, and present their work.
 
-00:01:11.119 --> 00:01:17.920
-with teammates, make technical
-decisions, work through ambiguity, and
+01:08.561 --> 01:12.291
+They may also need to collaborate with
+teammates, make technical decisions,
 
-00:01:15.680 --> 00:01:22.880
-connect course concepts to a larger
+01:12.301 --> 01:15.571
+work through ambiguity,
+and connect course concepts to a larger
+
+01:15.581 --> 01:17.331
 computing problem.
 
-00:01:20.320 --> 00:01:28.479
-FORAP does not try to define all of
-project-based learning. Instead, it
+01:17.341 --> 01:20.621
+FORAP does not try to define
+all of project-based learning.
 
-00:01:25.439 --> 00:01:33.119
-focuses on how computing PjBL projects
-can be organized and packaged so that
+01:20.631 --> 01:24.681
+Instead, it focuses on how computing
+PjBL projects can be organized
 
-00:01:30.799 --> 00:01:38.320
-they can be reused and adapted by other
-instructors across different courses and
+01:24.691 --> 01:28.681
+and packaged so that they can be reused
+and adapted by other instructors
 
-00:01:35.280 --> 00:01:43.920
-instructional contexts. FORAP is
-motivated by three recurring imperatives
+01:28.691 --> 01:32.250
+across different courses
+and instructional contexts.
 
-00:01:41.119 --> 00:01:49.040
-in computing project-based learning. The
-first is the instructor imperative.
+01:32.260 --> 01:36.240
+FORAP is motivated by three
+recurring imperatives in computing
 
-00:01:46.799 --> 00:01:53.840
+01:36.250 --> 01:38.200
+project-based learning.
+
+01:38.210 --> 01:40.470
+The first is the instructor imperative.
+
+01:40.480 --> 01:44.570
 Instructors often face substantial
 workload when they design a new project,
 
-00:01:51.280 --> 00:01:58.079
-adopt an existing project, adapt that
-project to a local course context,
+01:44.580 --> 01:49.150
+adopt an existing project, adapt
+that project to a local course context,
 
-00:01:56.079 --> 00:02:03.759
-implement it during the semester, and
-sustain the materials over time. The
+01:49.160 --> 01:53.340
+implement it during the semester,
+and sustain the materials over time.
 
-00:02:01.200 --> 00:02:07.360
-second is the student imperative.
+01:53.350 --> 01:55.800
+The second is the student imperative.
+
+01:55.810 --> 01:59.350
 Computing projects often involve
-
-00:02:05.520 --> 00:02:11.840
 technical barriers that can prevent
-students from making progress. These
 
-00:02:09.759 --> 00:02:15.840
-barriers can include installation and
-configuration problems, gaps in
+01:59.360 --> 02:01.370
+students from making progress.
 
-00:02:13.920 --> 00:02:20.800
-prerequisite knowledge, debugging
+02:01.380 --> 02:04.960
+These barriers can include installation
+and configuration problems,
+
+02:04.970 --> 02:09.870
+gaps in prerequisite knowledge, debugging
 difficulties, testing, deployment,
 
-00:02:18.400 --> 00:02:24.879
-version control, documentation, and
-other practical challenges that arise
+02:09.880 --> 02:13.820
+version control, documentation,
+and other practical challenges that arise
 
-00:02:22.720 --> 00:02:29.360
+02:13.830 --> 02:15.410
 during project work.
+
+02:15.420 --> 02:17.750
 The third is the assessment imperative.
 
-00:02:27.520 --> 00:02:33.680
+02:17.760 --> 02:21.060
 In project-based learning, it can be
 difficult to assess higher-order
 
-00:02:31.040 --> 00:02:37.760
-thinking, formative progress, individual
-contribution in collaborative settings
+02:21.070 --> 02:24.800
+thinking, formative progress,
+individual contribution in collaborative
 
-00:02:35.680 --> 00:02:42.959
-and what students have actually learned
-beyond the final project artifact.
+02:24.810 --> 02:27.980
+settings, and what students have
+actually learned beyond the final
 
-00:02:40.800 --> 00:02:46.720
+02:27.990 --> 02:29.630
+project artifact.
+
+02:29.640 --> 02:33.640
 FORAP is intended to respond to these
 imperatives by organizing project
 
-00:02:44.720 --> 00:02:53.519
-materials in a more coordinated and
-adoption-ready way. So what is FORAP?
+02:33.650 --> 02:37.270
+materials in a more coordinated
+and adoption-ready way.
 
-00:02:51.280 --> 00:02:58.319
-FORAP is a packaging framework for
-computing PjBL projects. It is a way to
+02:37.280 --> 02:38.840
+So, what is FORAP?
 
-00:02:56.480 --> 00:03:03.920
-organize a project so that another
-instructor can understand it, judge its
+02:38.850 --> 02:41.750
+FORAP is a packaging framework
+for computing project-based
 
-00:03:00.720 --> 00:03:08.959
-fit, adopt it, and adapt it. The
-framework includes principles, project
+02:41.760 --> 02:43.130
+learning projects.
 
-00:03:06.239 --> 00:03:13.120
-design goals, and structural components.
-Together, these help define what should
+02:43.140 --> 02:46.670
+It provides a common structure
+for sharing and reusing projects,
 
-00:03:10.959 --> 00:03:19.360
-be included in a reusable project
-package. It is also important to say
+02:46.680 --> 02:51.540
+together with coordinated support for
+instructors, students, and assessment.
 
-00:03:15.840 --> 00:03:25.680
-what FORAP is not. FORAP is not a single
-project. It is not a full curriculum. It
+02:51.550 --> 02:56.470
+This helps another instructor understand
+a project, judge its fit, adopt it,
 
-00:03:22.239 --> 00:03:30.239
-is not a general PjBL process framework.
-It is focused on computing PjBL projects
+02:56.480 --> 02:57.880
+and adapt it.
 
-00:03:28.560 --> 00:03:34.799
-and on how those projects can be
-packaged with coordinated support and
+02:57.890 --> 03:02.120
+Applying the framework to projects
+proposed by students or external clients
 
-00:03:32.319 --> 00:03:39.360
-assessment materials. The architecture
-of FORAP gives the framework its
+03:02.130 --> 03:05.190
+may be more challenging when
+their requirements and technologies
 
-00:03:36.959 --> 00:03:44.799
-overall structure. At the top are the
-guiding principles. These include two
+03:05.200 --> 03:07.130
+are initially unknown.
 
-00:03:41.920 --> 00:03:48.959
-groups, the PjBL principles and the
-design goals. The principles describe
+03:07.140 --> 03:10.250
+The framework includes principles,
+project design goals,
 
-00:03:47.280 --> 00:03:52.959
-the pedagogical direction of the
-framework while the design goals
+03:10.260 --> 03:12.020
+and structural components.
 
-00:03:50.959 --> 00:03:57.840
-translate the needs of instructors and
-students into practical directions for
+03:12.030 --> 03:15.240
+Together, these help define what
+should be included in a reusable
 
-00:03:55.040 --> 00:04:02.720
-organizing projects. The middle of the
-architecture is the set of support
+03:15.250 --> 03:16.980
+project package.
 
-00:03:59.599 --> 00:04:07.200
-packages. FORAP organizes each project
-through three complementary packages. An
+03:16.990 --> 03:20.020
+It is also important
+to say what FORAP is not.
 
-00:04:05.200 --> 00:04:12.239
-instructor support package, a student
-support package, and an assessment
+03:20.030 --> 03:22.090
+FORAP is not a single project.
 
-00:04:09.120 --> 00:04:17.040
-package. The PjBL principles and design
-goals motivate and guide how these
+03:22.100 --> 03:23.890
+It is not a full curriculum.
 
-00:04:14.400 --> 00:04:20.959
-support packages are organized. The
-architecture also includes project
+03:23.900 --> 03:27.329
+It is not a general
+PjBL process framework.
 
-00:04:18.880 --> 00:04:25.600
-attributes which help describe the
-nature and fit of a project and a
+03:27.339 --> 03:31.659
+The architecture of FORAP gives
+the framework its overall structure.
 
-00:04:23.360 --> 00:04:30.720
-project portfolio which is intended to
-support discovery and sharing of fully
+03:31.669 --> 03:34.899
+At the base of the diagram
+are the guiding principles.
 
-00:04:28.080 --> 00:04:35.520
-packaged FORAP projects. The project
-attributes provide the representation of
+03:34.909 --> 03:39.869
+These include two groups: the PjBL
+principles and the design goals.
 
-00:04:32.800 --> 00:04:39.840
-each project within the portfolio.
-The next slides walk through these parts
+03:39.879 --> 03:43.499
+The principles describe the pedagogical
+direction of the framework,
 
-00:04:37.199 --> 00:04:44.320
-of the architecture in order. The first
-major part of the architecture is the
+03:43.509 --> 03:47.259
+while the design goals translate the
+needs of instructors and students into
 
-00:04:42.000 --> 00:04:49.919
-guiding principles. The guiding
-principles include two groups. The first
+03:47.269 --> 03:50.489
+practical directions for
+organizing projects.
 
-00:04:46.960 --> 00:04:53.919
-group is the PjBL principles. These are
-principles of project-based learning
+03:50.499 --> 03:53.659
+At the top of the diagram
+are the support packages.
 
-00:04:51.759 --> 00:04:59.440
+03:53.669 --> 03:57.899
+FORAP organizes each project through
+three complementary packages:
+
+03:57.909 --> 04:01.199
+an Instructor Support Package,
+a Student Support Package,
+
+04:01.209 --> 04:03.259
+and an Assessment Package.
+
+04:03.269 --> 04:07.339
+The PjBL principles and design goals
+motivate and guide how these support
+
+04:07.349 --> 04:09.079
+packages are organized.
+
+04:09.089 --> 04:12.019
+In the middle of the diagram
+are the project attributes,
+
+04:12.029 --> 04:15.149
+which help describe the nature
+and fit of a project.
+
+04:15.159 --> 04:19.869
+The project portfolio is the collection
+of projects packaged using FORAP.
+
+04:19.879 --> 04:23.629
+Let’s begin with the PjBL principles
 that are especially relevant to project
+
+04:23.639 --> 04:25.579
 design in computing.
 
-00:04:56.560 --> 00:05:03.919
+04:25.589 --> 04:29.739
 The five PjBL principles are authentic
-learning, active learning, self-directed
+learning, active learning,
 
-00:05:01.919 --> 00:05:08.800
-learning, collaborative learning, and
-critical thinking. In FORAP, authentic
+04:29.749 --> 04:33.749
+self-directed learning, collaborative
+learning, and critical thinking.
 
-00:05:07.199 --> 00:05:13.120
-learning means that projects should
-connect learning to realistic and
+04:33.759 --> 04:37.149
+In FORAP, authentic learning means
+that projects should connect learning
 
-00:05:10.639 --> 00:05:17.919
-relevant contexts. Active and
-self-directed learning emphasize student
+04:37.159 --> 04:39.569
+to realistic and relevant contexts.
 
-00:05:15.199 --> 00:05:23.120
-engagement in project tasks, planning,
-research, decision-making, and working through
+04:39.579 --> 04:43.219
+Active and self-directed learning
+emphasize student engagement in project
 
-00:05:20.479 --> 00:05:27.039
-ambiguity with appropriate support.
+04:43.229 --> 04:46.239
+tasks, planning, research,
+decision-making,
+
+04:46.249 --> 04:49.819
+and working through ambiguity
+with appropriate support.
+
+04:49.829 --> 04:52.879
 Collaborative learning emphasizes
+teamwork, communication,
 
-00:05:24.880 --> 00:05:31.520
-teamwork, communication, and shared
-responsibility. As for the support
+04:52.889 --> 04:55.259
+and shared responsibility.
 
-00:05:29.360 --> 00:05:36.160
-packages, the first one is the
-instructor support package. This package
+04:55.269 --> 04:59.549
+Critical thinking asks students to
+analyze problems, evaluate alternatives,
 
-00:05:34.320 --> 00:05:41.919
-includes the materials an instructor
-needs in order to adopt, implement, and
+04:59.559 --> 05:03.109
+and justify their design
+and implementation decisions.
 
-00:05:38.960 --> 00:05:47.039
-adapt a project with less effort. It is
-intended to reduce barriers related to
+05:03.119 --> 05:05.349
+The second group is the design goals.
 
-00:05:44.160 --> 00:05:51.280
-time, planning, organization, and
-student support.
+05:05.359 --> 05:09.759
+These design goals are derived from
+the three imperatives described earlier.
 
-00:05:49.039 --> 00:05:55.440
-The project overview explains what the
-project is for and summarizes its
+05:09.769 --> 05:12.769
+They represent needs that can be
+addressed at the project level through
 
-00:05:53.520 --> 00:06:00.479
-learning objectives, prerequisites,
-knowledge, nature of tasks, and key
+05:12.779 --> 05:15.799
+how the project is
+organized and packaged.
 
-00:05:58.080 --> 00:06:05.919
-project attributes. It also provides
-adoption and adaptation guidance.
+05:15.809 --> 05:18.129
+FORAP includes five design goals.
 
-00:06:04.000 --> 00:06:10.160
+05:18.139 --> 05:20.619
+Projects should be aligned
+with learning objectives.
+
+05:20.629 --> 05:23.169
+They should be reusable and adaptable.
+
+05:23.179 --> 05:25.549
+They should support
+teaching and learning.
+
+05:25.559 --> 05:27.869
+They should have challenges
+that are appropriate to the students
+
+05:27.879 --> 05:29.679
+and course context.
+
+05:29.689 --> 05:33.692
+Finally, they should support
+both formative and summative assessment.
+
+05:33.702 --> 05:37.162
+As for the support packages,
+the first one is the Instructor
+
+05:37.172 --> 05:38.762
+Support Package.
+
+05:38.772 --> 05:42.802
+This package includes the materials
+an instructor needs in order to adopt,
+
+05:42.812 --> 05:45.832
+implement,
+and adapt a project with less effort.
+
+05:45.842 --> 05:49.932
+It is intended to reduce barriers
+related to time, planning, organization,
+
+05:49.942 --> 05:51.642
+and student support.
+
+05:51.652 --> 05:55.422
+The project overview explains what
+the project is for and summarizes
+
+05:55.432 --> 05:59.172
+its learning objectives,
+prerequisite knowledge, nature of tasks,
+
+05:59.182 --> 06:01.212
+and key project attributes.
+
+06:01.222 --> 06:04.492
+It also provides adoption
+and adaptation guidance.
+
+06:04.502 --> 06:07.912
 Instructor notes document practical
-implementation knowledge. This can
+implementation knowledge.
 
-00:06:08.080 --> 00:06:14.800
-include teaching notes, common student
-difficulties, points where students
+06:07.922 --> 06:11.122
+This can include teaching notes,
+common student difficulties,
 
-00:06:12.160 --> 00:06:18.560
-usually need help, timing suggestions,
-and what needs updates as technologies
+06:11.132 --> 06:14.422
+points where students usually need help,
+timing suggestions,
 
-00:06:16.960 --> 00:06:22.800
-change.
+06:14.432 --> 06:17.152
+and what needs updates
+as technologies change.
+
+06:17.162 --> 06:20.622
 The package can also include a reference
+course, which shows how the project
 
-00:06:20.639 --> 00:06:28.319
-course, which shows how the project has
-been integrated into a syllabus, course
+06:20.632 --> 06:24.932
+has been integrated into a syllabus,
+course schedule, and assessment plan.
 
-00:06:24.960 --> 00:06:32.479
-schedule, and assessment plan.
+06:24.942 --> 06:28.502
 The package also includes sample task
-
-00:06:30.560 --> 00:06:37.199
 solutions that support instructor
-preparation, demonstration, and
 
-00:06:34.479 --> 00:06:41.840
-evaluation. The second support package
-is the student support package. This
+06:28.512 --> 06:32.112
+preparation, demonstration,
+and evaluation.
 
-00:06:39.919 --> 00:06:45.919
-package contains the materials students
-use to make progress during the project.
+06:32.122 --> 06:35.552
+The second support package is
+the Student Support Package.
 
-00:06:44.240 --> 00:06:50.400
-It is designed to address common
-technical challenges, especially
+06:35.562 --> 06:38.642
+This package contains the materials
+students use to make progress during
 
-00:06:47.919 --> 00:06:54.160
-installation and configuration issues,
-prerequisite gaps, and difficulties
+06:38.652 --> 06:39.892
+the project.
 
-00:06:52.479 --> 00:06:58.720
-students encounter while completing
-project tasks. The package includes
+06:39.902 --> 06:42.642
+It is designed to address
+common technical challenges,
 
-00:06:56.720 --> 00:07:03.120
-installation guidelines, which may include
-written or video guides, or tools that help
+06:42.652 --> 06:46.822
+especially installation and configuration
+issues, prerequisite gaps,
 
-00:07:01.280 --> 00:07:07.759
-students set up required tools and
-environments. It includes task
+06:46.832 --> 06:50.832
+and difficulties students encounter
+while completing project tasks.
 
-00:07:05.280 --> 00:07:13.039
-scaffolding such as task instructions,
-milestone checklists, starter code,
+06:50.842 --> 06:54.132
+The package includes installation
+guidelines, which may include written
 
-00:07:10.240 --> 00:07:17.360
-configuration files, hints, diagrams,
-and templates. It includes laboratory
+06:54.142 --> 06:56.782
+or video guides,
+or tools that help students set up
 
-00:07:15.599 --> 00:07:22.000
-exercises that help students fill
-prerequisite knowledge gaps or practice
+06:56.792 --> 06:58.322
+required tools and environments.
 
-00:07:19.599 --> 00:07:26.160
-required tools. It also includes
-resources such as lecture slides,
+06:58.332 --> 07:02.352
+It includes task scaffolding
+such as task instructions,
 
-00:07:24.080 --> 00:07:29.840
-official documentation, protocol
-specifications, or other supporting
+07:02.362 --> 07:06.182
+milestone checklists,
+starter code, configuration files,
 
-00:07:28.160 --> 00:07:34.880
-references students may need during
-the project. The main purpose is to
+07:06.192 --> 07:08.212
+hints, diagrams, and templates.
 
-00:07:32.560 --> 00:07:38.960
-reduce avoidable technical barriers and
-help students continue making progress
+07:08.222 --> 07:12.082
+It includes laboratory exercises
+that help students fill prerequisite
 
-00:07:36.639 --> 00:07:43.919
-through the project. The third support
-package is the assessment package. This
+07:12.092 --> 07:15.072
+knowledge gaps or practice
+required tools.
 
-00:07:41.919 --> 00:07:49.120
-package includes materials used to
-support both formative and summative
+07:15.082 --> 07:19.532
+It also includes resources, such as
+lecture slides, official documentation,
 
-00:07:46.160 --> 00:07:53.199
-assessment in a FORAP project. It is
-organized around the project's learning
+07:19.542 --> 07:23.412
+protocol specifications, or other
+supporting references students may need
 
-00:07:50.880 --> 00:07:58.080
-objectives so that assessment remains
-connected to what students are expected
+07:23.422 --> 07:24.832
+during the project.
 
-00:07:55.120 --> 00:08:02.639
-to know and be able to do.
+07:24.842 --> 07:28.582
+The main purpose is to reduce avoidable
+technical barriers and help students
+
+07:28.592 --> 07:31.351
+continue making progress
+through the project.
+
+07:31.361 --> 07:34.981
+The third support package
+is the Assessment Package.
+
+07:34.991 --> 07:39.411
+This package includes materials used
+to support both formative and summative
+
+07:39.421 --> 07:41.841
+assessment in a FORAP project.
+
+07:41.851 --> 07:45.441
+It is organized around the project's
+learning objectives so that assessment
+
+07:45.451 --> 07:50.031
+remains connected to what students
+are expected to know and be able to do.
+
+07:50.041 --> 07:54.231
 Phased milestones define intermediate
+deliverables and feedback points
 
-00:08:00.639 --> 00:08:07.599
-deliverables and feedback points during
-project execution. These milestones help
+07:54.241 --> 07:56.371
+during project execution.
 
-00:08:05.520 --> 00:08:12.879
-make student progress visible while the
-project is still unfolding.
+07:56.381 --> 07:59.831
+These milestones help make student
+progress visible while the project
 
-00:08:10.479 --> 00:08:16.800
-Transfer-oriented design problems are
-scenario-based problems that assess
+07:59.841 --> 08:01.611
+is still unfolding.
 
-00:08:14.879 --> 00:08:21.599
-learning beyond the original project
-tasks. They are intended to elicit
+08:01.621 --> 08:06.031
+Transfer-oriented design problems
+are scenario-based problems that assess
 
-00:08:19.280 --> 00:08:25.360
-higher-order thinking and can be used in
-exams, presentations, or project
+08:06.041 --> 08:08.921
+learning beyond
+the original project tasks.
 
-00:08:23.840 --> 00:08:29.840
-reviews.
+08:08.931 --> 08:13.131
+They are intended to elicit higher-order
+thinking and can be used in exams,
+
+08:13.141 --> 08:15.741
+presentations, or project reviews.
+
+08:15.751 --> 08:19.661
 The detailed rubric provides criteria
+aligned with the learning objectives
 
-00:08:27.840 --> 00:08:34.560
-aligned with the learning objectives for
-evaluating project artifacts such as
+08:19.671 --> 08:24.191
+for evaluating project artifacts such
+as code, design documents, reports,
 
-00:08:32.080 --> 00:08:38.399
-code, design documents, reports, and
-presentations.
+08:24.201 --> 08:26.091
+and presentations.
 
-00:08:36.399 --> 00:08:42.479
+08:26.101 --> 08:29.541
 Together, these assessment materials
-help connect the project work to
+help connect the project work
 
-00:08:40.080 --> 00:08:47.200
-evidence of learning. In addition to the
-support packages, FORAP describes each
+08:29.551 --> 08:31.271
+to evidence of learning.
 
-00:08:45.279 --> 00:08:52.480
-project through a set of project
-attributes. These attributes act as a
+08:31.281 --> 08:35.251
+In addition to the support packages,
+FORAP describes each project through
 
-00:08:50.000 --> 00:08:57.120
-concise project profile. They help
-instructors understand the nature of the
+08:35.261 --> 08:37.291
+a set of project attributes.
 
-00:08:54.480 --> 00:09:02.560
-project, compare it with other projects,
-judge whether it fits a course, and
+08:37.301 --> 08:40.471
+These attributes act as
+a concise project profile.
 
-00:08:59.279 --> 00:09:06.560
-identify where adaptation may be needed.
+08:40.481 --> 08:43.291
+They help instructors understand
+the nature of the project,
+
+08:43.301 --> 08:46.641
+compare it with other projects,
+judge whether it fits a course,
+
+08:46.651 --> 08:49.561
+and identify where
+adaptation may be needed.
+
+08:49.571 --> 08:52.751
 The first describes whether the project
+is a greenfield project built
 
-00:09:04.560 --> 00:09:11.680
-is a greenfield project built from
-scratch or a brownfield project that
+08:52.761 --> 08:57.681
+from scratch or a brownfield project
+that modifies an existing system.
 
-00:09:08.880 --> 00:09:15.600
-modifies an existing system.
+08:57.691 --> 09:01.271
 The second attribute is scope and
+duration, which describes the expected
 
-00:09:13.600 --> 00:09:20.480
-duration which describes the time
+09:01.281 --> 09:04.271
+workload and the time
 required for completion.
 
-00:09:18.000 --> 00:09:24.399
-The third is technical complexity which
-describes the expected level of
+09:04.281 --> 09:07.961
+The third is technical complexity,
+which describes the expected level
 
-00:09:22.080 --> 00:09:28.080
-difficulty in terms of technical depth,
-integration effort and implementation
+09:07.971 --> 09:11.641
+of difficulty in terms of technical
+depth, integration effort,
 
-00:09:26.399 --> 00:09:32.000
-demands.
-The fourth attribute is domain or
+09:11.651 --> 09:13.721
+and implementation demands.
 
-00:09:30.160 --> 00:09:36.080
-discipline. This identifies the
-computing area or subject context of the
+09:13.731 --> 09:16.801
+The fourth attribute is
+domain or discipline.
 
-00:09:34.480 --> 00:09:40.399
-project.
+09:16.811 --> 09:21.261
+This identifies the computing area
+or subject context of the project.
+
+09:21.271 --> 09:25.761
 The fifth attribute is competency
+specification, which is optional.
 
-00:09:38.080 --> 00:09:44.560
-specification which is optional. When
-included, it makes the project's
+09:25.771 --> 09:29.351
+When included, it describes the intended
+learning outcomes in a form
 
-00:09:42.080 --> 00:09:48.480
-learning objectives explicit. It can be
-written in a clear, structured, and
+09:29.361 --> 09:33.731
+that instructors can compare across
+projects, courses, and curricula.
 
-00:09:46.480 --> 00:09:53.040
-comparable format such as through the
-competency model of CC2020.
+09:33.741 --> 09:37.624
+The CC2020 competency
+model is one example.
 
-00:09:51.120 --> 00:09:58.080
-An illustrative example is the
-Touchalytics project. In this project,
+09:37.634 --> 09:41.294
+The Project Portfolio is intended
+to become a centralized place where
 
-00:09:55.839 --> 00:10:03.040
-students build an Android authentication
-application that uses swipe behavior as
+09:41.304 --> 09:46.994
+computing instructors can find, compare,
+and share FORAP-based projects.
 
-00:10:00.320 --> 00:10:06.959
-a biometric signal. The project involves
-storing interaction data in cloud
+09:47.004 --> 09:50.644
+The portfolio currently includes
+fourteen computing projects.
 
-00:10:04.880 --> 00:10:11.600
-storage and processing that data with a
-Python-based machine learning backend.
+09:50.654 --> 09:53.294
+These projects represent
+different computing areas,
 
-00:10:09.600 --> 00:10:16.320
-The example shows how a project can be
-described using the FORAP attributes.
+09:53.304 --> 09:58.594
+greenfield and brownfield contexts,
+difficulty levels, and durations.
 
-00:10:14.240 --> 00:10:21.360
-The codebase context is a greenfield
-mobile application project. The scope is
+09:58.604 --> 10:02.634
+The longer-term direction is to turn
+this collection into a public platform
 
-00:10:18.959 --> 00:10:25.760
-medium to large, typically 6 to 8 weeks
-with staged milestones. The technical
+10:02.644 --> 10:06.484
+where instructors can share packaged
+projects, find projects from others,
 
-00:10:23.839 --> 00:10:30.079
-complexity is high because the project
-involves mobile development, behavioral
+10:06.494 --> 10:09.844
+and search or filter by FORAP attributes.
 
-00:10:27.839 --> 00:10:34.000
-data capture, cloud storage, and machine
-learning-based authentication. The
+10:09.854 --> 10:12.374
+This concludes the overview of FORAP.
 
-00:10:32.240 --> 00:10:38.160
-domain includes mobile computing,
-behavioral biometrics, and machine
+10:12.384 --> 10:15.394
+Further information about the framework
+and the project portfolio
 
-00:10:35.839 --> 00:10:41.600
-learning. The competency statement is to
-design a mobile behavioral-authentication
-
-00:10:39.600 --> 00:10:46.240
-application that captures and stores
-swipe interactions and applies machine
-
-00:10:43.519 --> 00:10:50.160
-learning. The example also shows how the
-support packages can be applied. Student
-
-00:10:48.480 --> 00:10:54.959
-materials include setup guidance for
-Python, Android Studio, Firebase, and
-
-00:10:52.720 --> 00:10:58.399
-machine learning libraries. Instructor
-materials include adoption guidance,
-
-00:10:56.720 --> 00:11:02.160
-deployment notes, implementation
-samples, and sample solutions.
-
-00:11:00.399 --> 00:11:06.640
-Assessment materials include staged
-milestones, rubrics, and transfer-oriented
-
-00:11:04.079 --> 00:11:10.800
-design problems. The project
-portfolio is intended to become a
-
-00:11:08.800 --> 00:11:16.720
-centralized place where computing
-instructors can find, compare, and share
-
-00:11:13.920 --> 00:11:21.040
-FORAP-based projects. The website
-currently shows a collection of packaged
-
-00:11:18.800 --> 00:11:25.279
-projects in the portfolio. These
-projects represent different computing
-
-00:11:22.800 --> 00:11:28.959
-areas, greenfield and brownfield
-contexts, difficulty levels, and
-
-00:11:27.360 --> 00:11:33.600
-durations.
-The longer-term direction is to turn this
-
-00:11:31.200 --> 00:11:38.320
-collection into a public platform where
-instructors can share packaged projects,
-
-00:11:36.000 --> 00:11:44.079
-find projects from others, and search or
-filter by FORAP attributes. This
-
-00:11:41.040 --> 00:11:47.839
-concludes the brief overview of FORAP.
-Please use the FORAP website as the
-
-00:11:46.240 --> 00:11:51.839
-reference material for the full
-framework details.
-
-00:11:49.839 --> 00:11:56.480
-As a next step, we would like to
-validate the framework by collecting
-
-00:11:53.680 --> 00:12:00.160
-feedback from reviewers. After reviewing
-the material, please complete the
-
-00:11:58.480 --> 00:12:05.440
-questionnaire which is intended to
-collect feedback on the clarity,
-
-00:12:02.160 --> 00:12:10.399
-completeness, and usefulness of FORAP.
-Thank you again for reviewing the
-
-00:12:06.959 --> 00:12:10.399
-framework and providing your feedback.
+10:15.404 --> 10:17.130
+is available on the FORAP website.
