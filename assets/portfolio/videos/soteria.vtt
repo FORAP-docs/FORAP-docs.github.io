@@ -1,0 +1,134 @@
+WEBVTT
+
+00:00.750 --> 00:02.480
+Soteria is a web application
+
+00:02.490 --> 00:06.240
+that uses typing rhythm as
+a second authentication factor.
+
+00:06.250 --> 00:07.310
+Soteria measures
+
+00:07.320 --> 00:09.820
+how long a person holds down each key
+
+00:09.830 --> 00:11.770
+and the time between keystrokes.
+
+00:11.780 --> 00:13.630
+This form of behavioral biometrics
+
+00:13.640 --> 00:15.830
+is called keystroke dynamics.
+
+00:15.840 --> 00:19.070
+During enrollment,
+Soteria builds separate typing profiles
+
+00:19.080 --> 00:21.220
+for login and account recovery.
+
+00:21.230 --> 00:23.050
+If a person’s typing differs too much
+
+00:23.060 --> 00:24.800
+from the corresponding profile,
+
+00:24.810 --> 00:26.980
+or there’s too little data to compare,
+
+00:26.990 --> 00:29.830
+Soteria requests a one-time password.
+
+00:29.840 --> 00:32.990
+In this project,
+students modify the existing application
+
+00:33.000 --> 00:34.830
+through five software change tasks
+
+00:34.840 --> 00:36.740
+of varying difficulty.
+
+00:36.750 --> 00:40.030
+One task changes how Soteria
+delivers that password.
+
+00:40.040 --> 00:43.000
+Currently, part of the code
+arrives by text message
+
+00:43.010 --> 00:44.650
+and the rest by email.
+
+00:44.660 --> 00:47.440
+Students modify both login
+and account recovery
+
+00:47.450 --> 00:50.340
+to send the entire code
+in one text message.
+
+00:50.350 --> 00:51.460
+In another task,
+
+00:51.470 --> 00:53.960
+students rearrange
+the login form and image
+
+00:53.970 --> 00:56.530
+while preserving
+the existing functionality.
+
+00:56.540 --> 00:58.840
+Two tasks focus on the signup form.
+
+00:58.850 --> 01:00.440
+Students use template loops
+
+01:00.450 --> 01:02.190
+to generate the birthdate options
+
+01:02.200 --> 01:04.980
+and populate the list
+of states from the database.
+
+01:04.990 --> 01:07.420
+The remaining task involves
+adding a profile page
+
+01:07.430 --> 01:08.950
+that uses the current session
+
+01:08.960 --> 01:12.030
+to display only the signed-in
+user’s information.
+
+01:12.040 --> 01:13.430
+For each assigned task,
+
+01:13.440 --> 01:15.150
+students learn to locate the source code
+
+01:15.160 --> 01:17.360
+responsible for the existing behavior,
+
+01:17.370 --> 01:18.930
+implement new requirements,
+
+01:18.940 --> 01:22.660
+and test their changes while
+preserving related functionality.
+
+01:22.670 --> 01:24.550
+Soteria is a brownfield project
+
+01:24.560 --> 01:26.820
+in web development and biometrics.
+
+01:26.830 --> 01:28.400
+It takes four to six weeks
+
+01:28.410 --> 01:30.590
+and has medium technical complexity.

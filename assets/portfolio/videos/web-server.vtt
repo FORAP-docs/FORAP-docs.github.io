@@ -1,0 +1,144 @@
+WEBVTT
+
+00:00.750 --> 00:02.470
+In the Web Server project,
+
+00:02.480 --> 00:05.270
+students develop
+a client-server application
+
+00:05.280 --> 00:06.610
+that allows multiple users
+
+00:06.620 --> 00:08.170
+to perform calculations
+
+00:08.180 --> 00:10.050
+and share a workspace.
+
+00:10.060 --> 00:12.120
+The application consists of a server
+
+00:12.130 --> 00:15.290
+and a command-line client
+that acts as a browser.
+
+00:15.300 --> 00:18.250
+The browser sends arithmetic
+expressions to the server
+
+00:18.260 --> 00:20.250
+over a TCP connection.
+
+00:20.260 --> 00:22.390
+The server evaluates each expression
+
+00:22.400 --> 00:23.910
+and returns an updated table
+
+00:23.920 --> 00:26.320
+of variables and their values.
+
+00:26.330 --> 00:28.710
+The project is divided into three parts,
+
+00:28.720 --> 00:30.870
+each building on the previous one.
+
+00:30.880 --> 00:31.950
+In the first part,
+
+00:31.960 --> 00:34.570
+students implement session persistence.
+
+00:34.580 --> 00:37.780
+The browser stores a session
+identifier in a cookie file,
+
+00:37.790 --> 00:41.240
+while the server saves
+the corresponding variable table.
+
+00:41.250 --> 00:44.230
+This allows users to return
+to their previous workspace,
+
+00:44.240 --> 00:46.560
+even after the server restarts.
+
+00:46.570 --> 00:47.650
+In the second part,
+
+00:47.660 --> 00:49.600
+students introduce multithreading
+
+00:49.610 --> 00:52.950
+so the server can handle
+multiple browsers concurrently.
+
+00:52.960 --> 00:54.900
+Browsers sharing the same session
+
+00:54.910 --> 00:56.560
+automatically receive updates
+
+00:56.570 --> 00:59.040
+whenever one of them changes a variable.
+
+00:59.050 --> 01:01.410
+In the third part,
+students improve the server
+
+01:01.420 --> 01:03.690
+by validating arithmetic expressions
+
+01:03.700 --> 01:05.840
+and using a hash map to manage sessions
+
+01:05.850 --> 01:09.040
+with unique,
+randomly generated identifiers.
+
+01:09.050 --> 01:11.560
+Working in groups,
+students test the application
+
+01:11.570 --> 01:12.490
+on a single machine
+
+01:12.500 --> 01:14.260
+and across two machines,
+
+01:14.270 --> 01:16.470
+compare expected and observed results,
+
+01:16.480 --> 01:18.750
+and explain their design decisions.
+
+01:18.760 --> 01:19.820
+Through this work,
+
+01:19.830 --> 01:22.180
+students learn to manage persistent data,
+
+01:22.190 --> 01:23.810
+handle concurrent connections,
+
+01:23.820 --> 01:26.180
+synchronize access to shared resources,
+
+01:26.190 --> 01:29.980
+and select appropriate data
+structures for managing sessions.
+
+01:29.990 --> 01:31.900
+Web Server is a greenfield project
+
+01:31.910 --> 01:33.500
+in the systems domain.
+
+01:33.510 --> 01:35.130
+It takes four to six weeks
+
+01:35.140 --> 01:37.240
+and has medium technical complexity.

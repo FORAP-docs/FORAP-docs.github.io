@@ -1,0 +1,133 @@
+WEBVTT
+
+00:00.750 --> 00:03.210
+In the GPU project, students investigate
+
+00:03.220 --> 00:06.680
+when a GPU can process
+an image faster than a CPU.
+
+00:06.690 --> 00:08.500
+They implement the same image operations
+
+00:08.510 --> 00:10.230
+sequentially on the CPU
+
+00:10.240 --> 00:12.470
+and in parallel on the GPU.
+
+00:12.480 --> 00:15.590
+A GPU can process many pixels at once.
+
+00:15.600 --> 00:17.550
+Transferring the image to the GPU
+
+00:17.560 --> 00:20.260
+and bringing the result
+back also takes time.
+
+00:20.270 --> 00:22.700
+For small images,
+those transfers can outweigh
+
+00:22.710 --> 00:25.330
+the time saved by parallel processing.
+
+00:25.340 --> 00:28.050
+The project covers
+three image operations.
+
+00:28.060 --> 00:29.930
+To double an image’s width and height,
+
+00:29.940 --> 00:33.120
+students copy each pixel
+into a two-by-two block.
+
+00:33.130 --> 00:35.610
+To reflect the image
+across its vertical axis,
+
+00:35.620 --> 00:38.210
+they reverse the order
+of pixels in each row.
+
+00:38.220 --> 00:39.340
+To detect edges,
+
+00:39.350 --> 00:41.120
+they convert the image to grayscale
+
+00:41.130 --> 00:42.680
+and use the Sobel operator
+
+00:42.690 --> 00:45.350
+to identify sharp changes in intensity.
+
+00:45.360 --> 00:47.670
+For each operation,
+students write a kernel,
+
+00:47.680 --> 00:50.690
+a function that runs in
+parallel on the GPU.
+
+00:50.700 --> 00:51.870
+They learn how to use block
+
+00:51.880 --> 00:53.020
+and thread indices
+
+00:53.030 --> 00:54.240
+to determine which pixels
+
+00:54.250 --> 00:56.910
+or color channels each thread processes.
+
+00:56.920 --> 00:59.340
+Students run both versions
+on the same images
+
+00:59.350 --> 01:02.330
+and check that the outputs
+match pixel by pixel.
+
+01:02.340 --> 01:04.670
+They time the GPU kernel on its own,
+
+01:04.680 --> 01:06.010
+then include data transfers
+
+01:06.020 --> 01:08.980
+when comparing GPU and CPU performance.
+
+01:08.990 --> 01:10.880
+Finally, they measure the total time
+
+01:10.890 --> 01:13.800
+from loading each image
+to saving the result.
+
+01:13.810 --> 01:15.300
+Students document their experiments
+
+01:15.310 --> 01:17.930
+in notebooks so others can repeat them.
+
+01:17.940 --> 01:19.140
+This greenfield project
+
+01:19.150 --> 01:21.250
+consists of three independent tasks
+
+01:21.260 --> 01:23.160
+that students can complete in any order
+
+01:23.170 --> 01:25.050
+over four weeks.
+
+01:25.060 --> 01:27.000
+The technical complexity is medium,
+
+01:27.010 --> 01:28.890
+and the focus is parallel computing.

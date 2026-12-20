@@ -1,0 +1,147 @@
+WEBVTT
+
+00:00.750 --> 00:04.420
+In Distributed Tic-Tac-Toe,
+students start with an Android app
+
+00:04.430 --> 00:07.230
+that lets two people
+play on the same device.
+
+00:07.240 --> 00:09.210
+They build a server and extend the app
+
+00:09.220 --> 00:11.950
+so each player can use a separate device.
+
+00:11.960 --> 00:14.300
+The challenge is to keep
+both boards in sync
+
+00:14.310 --> 00:17.360
+while the server handles
+several games at once.
+
+00:17.370 --> 00:20.470
+Working in groups,
+students first design and test classes
+
+00:20.480 --> 00:21.860
+that represent players,
+
+00:21.870 --> 00:22.790
+game events,
+
+00:22.800 --> 00:26.370
+and the messages exchanged
+between the app and the server.
+
+00:26.380 --> 00:28.010
+Next, students use sockets
+
+00:28.020 --> 00:31.400
+to connect the Android app on
+each device to the server.
+
+00:31.410 --> 00:32.780
+When a player makes a move,
+
+00:32.790 --> 00:33.800
+the server stores it
+
+00:33.810 --> 00:36.100
+until the opponent’s app requests it.
+
+00:36.110 --> 00:37.660
+Students check that the move appears
+
+00:37.670 --> 00:39.630
+in the same square on both boards
+
+00:39.640 --> 00:41.850
+and that players take turns.
+
+00:41.860 --> 00:43.700
+Students then add registration,
+
+00:43.710 --> 00:44.340
+login,
+
+00:44.350 --> 00:46.330
+and player pairing to the server.
+
+00:46.340 --> 00:49.390
+A database stores account
+and game information.
+
+00:49.400 --> 00:51.910
+Using test clients,
+students check that a player
+
+00:51.920 --> 00:53.690
+can invite an online opponent
+
+00:53.700 --> 00:57.270
+and that the opponent can accept
+or decline the invitation.
+
+00:57.280 --> 01:00.560
+Finally, students build the Android
+screens for these features
+
+01:00.570 --> 01:02.670
+and connect them to gameplay.
+
+01:02.680 --> 01:04.070
+They test simultaneous games
+
+01:04.080 --> 01:07.350
+to check that each move reaches
+only the intended opponent.
+
+01:07.360 --> 01:10.170
+They also check that a disconnection
+ends the affected game
+
+01:10.180 --> 01:11.870
+while the others continue.
+
+01:11.880 --> 01:14.160
+Students learn to serialize
+and deserialize
+
+01:14.170 --> 01:15.580
+requests and responses
+
+01:15.590 --> 01:18.440
+for communication between
+the client and server.
+
+01:18.450 --> 01:19.790
+They use multithreading to handle
+
+01:19.800 --> 01:21.610
+concurrent connections on the server
+
+01:21.620 --> 01:23.790
+and run network operations
+in the background
+
+01:23.800 --> 01:26.560
+to keep the Android interface responsive.
+
+01:26.570 --> 01:27.740
+This greenfield project
+
+01:27.750 --> 01:29.130
+spans four milestones
+
+01:29.140 --> 01:30.920
+over six to eight weeks.
+
+01:30.930 --> 01:33.010
+Its technical complexity is medium,
+
+01:33.020 --> 01:36.290
+and it covers distributed
+systems and mobile development.

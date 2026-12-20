@@ -1,0 +1,133 @@
+WEBVTT
+
+00:00.750 --> 00:02.090
+In Touchalytics,
+
+00:02.100 --> 00:06.200
+students explore continuous
+authentication on mobile devices.
+
+00:06.210 --> 00:09.130
+They investigate whether swipe
+patterns can help verify
+
+00:09.140 --> 00:13.100
+that the same person is still using
+a device after it’s unlocked.
+
+00:13.110 --> 00:15.270
+First, students work in groups
+
+00:15.280 --> 00:16.810
+to build an Android application
+
+00:16.820 --> 00:18.900
+that responds to swipes.
+
+00:18.910 --> 00:20.390
+With participants’ consent,
+
+00:20.400 --> 00:23.230
+the app collects swipe
+data as they use it.
+
+00:23.240 --> 00:26.320
+Students learn to turn touch
+events into measurements.
+
+00:26.330 --> 00:27.360
+They extract features
+
+00:27.370 --> 00:31.430
+such as duration, distance,
+speed, and direction.
+
+00:31.440 --> 00:32.550
+During enrollment,
+
+00:32.560 --> 00:36.640
+students associate each swipe
+with a participant’s profile.
+
+00:36.650 --> 00:38.880
+They store the measurements
+in a cloud database
+
+00:38.890 --> 00:41.800
+using profile codes in place of names.
+
+00:41.810 --> 00:44.800
+For each profile,
+students train a binary classifier
+
+00:44.810 --> 00:46.680
+to distinguish that person’s swipes
+
+00:46.690 --> 00:48.830
+from those of other participants.
+
+00:48.840 --> 00:51.900
+They test it on swipes set
+aside before training.
+
+00:51.910 --> 00:54.140
+They learn to explain how
+similar swipe patterns
+
+00:54.150 --> 00:55.820
+can lead to a false match
+
+00:55.830 --> 00:58.000
+and how changes in one person’s behavior
+
+00:58.010 --> 00:59.730
+can lead to a missed match.
+
+00:59.740 --> 01:02.500
+Students then connect the app
+to a prediction service
+
+01:02.510 --> 01:05.570
+that checks a new swipe
+against the claimed profile.
+
+01:05.580 --> 01:06.780
+They use version control
+
+01:06.790 --> 01:10.090
+to coordinate changes across
+the app and the service.
+
+01:10.100 --> 01:11.330
+In their demonstration,
+
+01:11.340 --> 01:14.050
+students trace a swipe
+from capture to prediction
+
+01:14.060 --> 01:17.450
+and explain why a failed
+request gives no decision.
+
+01:17.460 --> 01:19.330
+These predictions are experimental
+
+01:19.340 --> 01:22.000
+and never control access
+to real accounts.
+
+01:22.010 --> 01:23.940
+This is a greenfield project.
+
+01:23.950 --> 01:26.030
+Students complete four cumulative tasks
+
+01:26.040 --> 01:27.590
+over six to eight weeks.
+
+01:27.600 --> 01:29.760
+The project has high technical complexity
+
+01:29.770 --> 01:33.390
+and covers biometrics, machine learning,
+and mobile development.

@@ -1,0 +1,171 @@
+WEBVTT
+
+00:00.750 --> 00:02.580
+In the Xfig project,
+
+00:02.590 --> 00:06.730
+students modify and extend
+an existing graphics application
+
+00:06.740 --> 00:09.380
+used to create and edit drawings.
+
+00:09.390 --> 00:12.630
+Xfig allows users to draw
+geometric shapes,
+
+00:12.640 --> 00:13.690
+add text,
+
+00:13.700 --> 00:15.180
+manipulate objects,
+
+00:15.190 --> 00:17.990
+and export drawings in different formats.
+
+00:18.000 --> 00:20.500
+Students work on enhancing
+these capabilities
+
+00:20.510 --> 00:23.860
+while preserving the application’s
+existing functionality.
+
+00:23.870 --> 00:26.410
+The project includes
+nine feature requests
+
+00:26.420 --> 00:28.150
+of varying difficulty.
+
+00:28.160 --> 00:30.210
+The easy feature requests involve
+
+00:30.220 --> 00:32.630
+extending rotation
+to support additional angles
+
+00:32.640 --> 00:34.420
+for rectangular objects,
+
+00:34.430 --> 00:38.020
+automatically adjusting the layer
+depth of newly created objects,
+
+00:38.030 --> 00:39.150
+and adding shortcuts for
+
+00:39.160 --> 00:40.640
+switching measurement units
+
+00:40.650 --> 00:42.410
+and undoing changes.
+
+00:42.420 --> 00:45.600
+The medium difficulty feature
+requests introduce tools for
+
+00:45.610 --> 00:46.200
+selecting
+
+00:46.210 --> 00:48.500
+and moving multiple objects together,
+
+00:48.510 --> 00:49.620
+and for quickly changing the
+
+00:49.630 --> 00:50.290
+fill,
+
+00:50.300 --> 00:50.830
+border,
+
+00:50.840 --> 00:53.080
+and text colors of drawing objects.
+
+00:53.090 --> 00:54.650
+The hard feature requests involve
+
+00:54.660 --> 00:56.130
+implementing multiple levels of
+
+00:56.140 --> 00:57.770
+Undo and Redo,
+
+00:57.780 --> 01:01.380
+supporting the export of drawings
+to Microsoft Visio format,
+
+01:01.390 --> 01:02.470
+and adding controls for
+
+01:02.480 --> 01:04.160
+bringing objects to the front
+
+01:04.170 --> 01:05.910
+or sending them to the back.
+
+01:05.920 --> 01:07.050
+Working in groups,
+
+01:07.060 --> 01:10.170
+students examine the application’s
+existing behavior,
+
+01:10.180 --> 01:12.480
+analyze their assigned feature requests,
+
+01:12.490 --> 01:14.760
+and develop testable requirements.
+
+01:14.770 --> 01:16.720
+They locate the relevant source code,
+
+01:16.730 --> 01:18.420
+assess how the proposed changes may
+
+01:18.430 --> 01:20.400
+affect other drawing operations,
+
+01:20.410 --> 01:22.200
+compare alternative designs,
+
+01:22.210 --> 01:24.130
+and implement their solutions.
+
+01:24.140 --> 01:26.840
+Students also review
+one another’s changes,
+
+01:26.850 --> 01:29.430
+develop test cases linked
+to the requirements,
+
+01:29.440 --> 01:31.930
+and demonstrate their implementations.
+
+01:31.940 --> 01:32.540
+Through this work,
+
+01:32.550 --> 01:36.250
+students learn to analyze and modify
+a legacy software system,
+
+01:36.260 --> 01:38.660
+evaluate the impact of software changes,
+
+01:38.670 --> 01:42.800
+and verify that new functionality
+preserves existing behavior.
+
+01:42.810 --> 01:44.980
+Xfig is a brownfield project
+
+01:44.990 --> 01:47.480
+in legacy systems and computer graphics.
+
+01:47.490 --> 01:49.490
+It takes six to ten weeks
+
+01:49.500 --> 01:51.490
+and has high technical complexity.

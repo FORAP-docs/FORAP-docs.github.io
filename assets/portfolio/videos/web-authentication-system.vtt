@@ -1,0 +1,116 @@
+WEBVTT
+
+00:00.750 --> 00:03.500
+In the Web Authentication System project,
+
+00:03.510 --> 00:06.190
+students work in groups
+to build a web application
+
+00:06.200 --> 00:08.060
+that verifies users’ identities
+
+00:08.070 --> 00:10.960
+and controls access
+to their account information.
+
+00:10.970 --> 00:14.880
+Students build a registration form
+that validates account details
+
+00:14.890 --> 00:17.330
+and prevents duplicate registrations.
+
+00:17.340 --> 00:20.170
+They also implement email verification.
+
+00:20.180 --> 00:23.200
+The application sends a code
+to the registered email address
+
+00:23.210 --> 00:27.010
+and activates the account only
+after verifying the code.
+
+00:27.020 --> 00:29.100
+For login, students implement checks
+
+00:29.110 --> 00:31.940
+for a verified account
+and a valid password.
+
+00:31.950 --> 00:34.220
+A successful login starts a session
+
+00:34.230 --> 00:35.540
+that gives the user access
+
+00:35.550 --> 00:39.020
+to a page displaying
+their name and email address.
+
+00:39.030 --> 00:42.330
+Students implement logout
+by ending that session.
+
+00:42.340 --> 00:45.280
+Students also develop
+two related features.
+
+00:45.290 --> 00:47.320
+A password change
+requires the application
+
+00:47.330 --> 00:49.530
+to verify the current password.
+
+00:49.540 --> 00:51.740
+Password recovery allows
+the account holder
+
+00:51.750 --> 00:53.730
+to reset a forgotten password
+
+00:53.740 --> 00:56.460
+using a one-time code sent by email.
+
+00:56.470 --> 00:59.680
+Students learn to store
+and verify passwords securely,
+
+00:59.690 --> 01:00.910
+manage sessions,
+
+01:00.920 --> 01:02.390
+validate user input,
+
+01:02.400 --> 01:04.690
+and handle authentication errors.
+
+01:04.700 --> 01:07.590
+They test and demonstrate how
+the application responds to
+
+01:07.600 --> 01:08.700
+a failed login
+
+01:08.710 --> 01:12.110
+and blocks access to protected
+pages after logout.
+
+01:12.120 --> 01:15.650
+Web Authentication System
+is a greenfield project.
+
+01:15.660 --> 01:18.270
+Students develop one web
+application from scratch
+
+01:18.280 --> 01:19.640
+over four weeks.
+
+01:19.650 --> 01:21.780
+The project has low technical complexity
+
+01:21.790 --> 01:23.890
+and covers security and web development.

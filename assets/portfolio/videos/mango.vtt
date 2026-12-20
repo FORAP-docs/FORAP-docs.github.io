@@ -1,0 +1,132 @@
+WEBVTT
+
+00:00.750 --> 00:03.740
+Mango is an open-source web application
+
+00:03.750 --> 00:07.030
+for monitoring and controlling
+automation systems.
+
+00:07.040 --> 00:09.240
+In this project, students work in groups
+
+00:09.250 --> 00:12.440
+to make changes
+to the existing application.
+
+00:12.450 --> 00:14.230
+The project includes seven independent
+
+00:14.240 --> 00:16.910
+feature requests of varying difficulty.
+
+00:16.920 --> 00:18.060
+Two are easy,
+
+00:18.070 --> 00:19.150
+four are medium,
+
+00:19.160 --> 00:21.250
+and one is hard.
+
+00:21.260 --> 00:22.650
+For one easy request,
+
+00:22.660 --> 00:24.770
+students limit the display
+of sensor readings
+
+00:24.780 --> 00:26.030
+to two decimal places
+
+00:26.040 --> 00:28.040
+without rounding.
+
+00:28.050 --> 00:30.070
+For a request of medium difficulty,
+
+00:30.080 --> 00:32.450
+students make large reports run faster
+
+00:32.460 --> 00:34.890
+without changing the results.
+
+00:34.900 --> 00:36.410
+For the hard feature request,
+
+00:36.420 --> 00:38.070
+students extend the report editor
+
+00:38.080 --> 00:39.130
+so users can choose
+
+00:39.140 --> 00:41.640
+and customize charts for each sensor.
+
+00:41.650 --> 00:43.130
+For each assigned request,
+
+00:43.140 --> 00:45.720
+students examine how
+Mango currently works,
+
+00:45.730 --> 00:47.500
+write the requirements for the change,
+
+00:47.510 --> 00:50.690
+and revise them after
+instructor feedback.
+
+00:50.700 --> 00:53.480
+They learn to trace a feature
+to the code that controls it
+
+00:53.490 --> 00:56.190
+and identify what else
+the change could affect.
+
+00:56.200 --> 00:58.280
+They use that analysis to choose a design
+
+00:58.290 --> 01:00.550
+and implement the change.
+
+01:00.560 --> 01:03.020
+They then write test cases
+for each requirement
+
+01:03.030 --> 01:05.490
+and check that related
+features still work.
+
+01:05.500 --> 01:07.970
+Students use version control
+to coordinate their work
+
+01:07.980 --> 01:10.360
+and review one another’s code.
+
+01:10.370 --> 01:13.110
+They document their design
+decisions and test results,
+
+01:13.120 --> 01:15.490
+then explain those decisions
+in a brief presentation
+
+01:15.500 --> 01:18.180
+and demonstrate the change.
+
+01:18.190 --> 01:20.140
+Mango is a brownfield project
+
+01:20.150 --> 01:21.920
+that takes six to eight weeks.
+
+01:21.930 --> 01:24.560
+Its overall technical
+complexity is medium,
+
+01:24.570 --> 01:27.190
+and it covers software
+maintenance and web development.

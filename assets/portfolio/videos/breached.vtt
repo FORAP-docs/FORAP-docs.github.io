@@ -1,0 +1,117 @@
+WEBVTT
+
+00:00.750 --> 00:02.640
+In the Breached project,
+
+00:02.650 --> 00:05.430
+students use hashing
+to protect personal data
+
+00:05.440 --> 00:07.920
+when checking for exposed credentials.
+
+00:07.930 --> 00:11.460
+How can people tell whether
+their credentials have been exposed?
+
+00:11.470 --> 00:14.970
+Someone might use the same password
+on several websites.
+
+00:14.980 --> 00:18.070
+If a data breach at one site
+reveals that password,
+
+00:18.080 --> 00:21.010
+their other accounts may also be at risk.
+
+00:21.020 --> 00:24.410
+Students receive a dataset
+of email addresses and passwords
+
+00:24.420 --> 00:26.650
+associated with a data breach.
+
+00:26.660 --> 00:29.070
+Working in pairs,
+they build a web service
+
+00:29.080 --> 00:31.670
+that checks the two hashes independently.
+
+00:31.680 --> 00:32.830
+In this example,
+
+00:32.840 --> 00:35.450
+the service finds a match
+for the email address.
+
+00:35.460 --> 00:37.780
+It finds no match for the password.
+
+00:37.790 --> 00:40.060
+The work is divided into two tasks.
+
+00:40.070 --> 00:41.770
+First, students write a program
+
+00:41.780 --> 00:45.100
+that hashes each email address
+and password separately,
+
+00:45.110 --> 00:48.250
+then stores both hashes
+together in a database.
+
+00:48.260 --> 00:51.160
+Next, they build
+the verification interface.
+
+00:51.170 --> 00:53.100
+The browser hashes both entries
+
+00:53.110 --> 00:55.800
+and sends only the hashes to the service.
+
+00:55.810 --> 00:58.860
+The form displays
+a separate result for each entry.
+
+00:58.870 --> 01:01.820
+Students learn to handle
+sensitive records responsibly
+
+01:01.830 --> 01:05.060
+and apply the same hashing method
+throughout the system.
+
+01:05.070 --> 01:06.760
+They learn to manage a database
+
+01:06.770 --> 01:08.800
+and connect a web form to it.
+
+01:08.810 --> 01:13.450
+They also explain why a missing result
+cannot rule out exposure elsewhere.
+
+01:13.460 --> 01:16.500
+Throughout the project,
+partners coordinate their work.
+
+01:16.510 --> 01:18.760
+Breached is a greenfield project.
+
+01:18.770 --> 01:20.720
+Students complete
+the two tasks in sequence
+
+01:20.730 --> 01:22.650
+over one to two weeks.
+
+01:22.660 --> 01:24.900
+The technical complexity is low.
+
+01:24.910 --> 01:28.840
+The project covers
+security, databases, and web development.

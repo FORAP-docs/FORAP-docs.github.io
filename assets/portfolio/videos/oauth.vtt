@@ -1,0 +1,131 @@
+WEBVTT
+
+00:00.750 --> 00:03.570
+In the Authentication
+and Authorization project,
+
+00:03.580 --> 00:06.200
+students work in groups
+to build a web application
+
+00:06.210 --> 00:08.700
+that supports several ways to sign in.
+
+00:08.710 --> 00:12.940
+They use OAuth 2.0 to let users
+decide whether the application
+
+00:12.950 --> 00:16.240
+can read their display
+name from another service.
+
+00:16.250 --> 00:18.460
+Students begin with local accounts.
+
+00:18.470 --> 00:19.720
+They implement registration
+
+00:19.730 --> 00:21.420
+and email verification,
+
+00:21.430 --> 00:23.740
+then add login and logout.
+
+00:23.750 --> 00:26.610
+They use sessions to protect
+each user’s profile.
+
+00:26.620 --> 00:29.600
+They also implement two
+ways to update a password.
+
+00:29.610 --> 00:31.550
+Users can change it while signed in
+
+00:31.560 --> 00:33.540
+or reset it if they forget it.
+
+00:33.550 --> 00:36.070
+Next, students add third-party sign-in
+
+00:36.080 --> 00:37.290
+using OpenID Connect
+
+00:37.300 --> 00:38.080
+for Google
+
+00:38.090 --> 00:38.670
+and OAuth
+
+00:38.680 --> 00:39.960
+for GitHub.
+
+00:39.970 --> 00:42.750
+They keep local, Google,
+and GitHub accounts separate,
+
+00:42.760 --> 00:45.020
+even when the email addresses match.
+
+00:45.030 --> 00:48.770
+For the final task,
+students build their own OAuth service.
+
+00:48.780 --> 00:50.660
+It includes an authorization server
+
+00:50.670 --> 00:52.540
+and a protected API.
+
+00:52.550 --> 00:54.300
+Students create a consent page
+
+00:54.310 --> 00:55.890
+where users can approve or decline
+
+00:55.900 --> 00:58.550
+a request to share their display name.
+
+00:58.560 --> 01:01.190
+Students test and demonstrate
+both outcomes.
+
+01:01.200 --> 01:03.020
+With approval, the web application
+
+01:03.030 --> 01:07.060
+uses an access token to retrieve
+the display name from the API.
+
+01:07.070 --> 01:08.420
+If the user declines,
+
+01:08.430 --> 01:11.180
+they remain signed in
+without sharing their name.
+
+01:11.190 --> 01:13.180
+Students use this example to explain how
+
+01:13.190 --> 01:15.980
+authentication verifies who a user is
+
+01:15.990 --> 01:19.780
+and how authorization determines
+what the application can access.
+
+01:19.790 --> 01:20.910
+This greenfield project
+
+01:20.920 --> 01:24.220
+consists of three tasks,
+each building on the previous one.
+
+01:24.230 --> 01:25.790
+It takes four to six weeks,
+
+01:25.800 --> 01:27.700
+has medium technical complexity,
+
+01:27.710 --> 01:29.890
+and covers security and web development.

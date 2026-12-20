@@ -1,0 +1,144 @@
+WEBVTT
+
+00:00.750 --> 00:02.920
+In the VS Code project,
+
+00:02.930 --> 00:05.050
+students modify and extend
+
+00:05.060 --> 00:06.380
+TODO Tracker,
+
+00:06.390 --> 00:08.930
+an existing Visual Studio Code extension
+
+00:08.940 --> 00:10.770
+that helps developers keep track
+
+00:10.780 --> 00:13.220
+of reminders in their source code.
+
+00:13.230 --> 00:15.530
+Developers often use comments such as
+
+00:15.540 --> 00:18.350
+TODO to indicate unfinished work
+
+00:18.360 --> 00:22.050
+and FIXME to identify
+problems that need attention.
+
+00:22.060 --> 00:25.430
+The existing extension
+recognizes TODO comments,
+
+00:25.440 --> 00:27.080
+highlights them in the editor,
+
+00:27.090 --> 00:30.320
+and displays the number
+of reminders in the current file.
+
+00:30.330 --> 00:32.770
+The project includes six feature requests
+
+00:32.780 --> 00:34.520
+of varying difficulty.
+
+00:34.530 --> 00:36.750
+One feature allows
+developers to configure
+
+00:36.760 --> 00:38.730
+which types of reminders to track
+
+00:38.740 --> 00:40.510
+and how they are highlighted.
+
+00:40.520 --> 00:43.270
+Another introduces a sidebar
+that lists reminders
+
+00:43.280 --> 00:45.380
+across the entire workspace.
+
+00:45.390 --> 00:47.870
+Students can further
+extend this functionality
+
+00:47.880 --> 00:50.130
+by adding filtering and navigation,
+
+00:50.140 --> 00:53.510
+and by keeping the list up
+to date as files change.
+
+00:53.520 --> 00:55.270
+Other feature requests introduce
+
+00:55.280 --> 00:58.320
+warnings for incorrectly
+formatted reminder owners
+
+00:58.330 --> 01:00.460
+and quick fixes that allow developers to
+
+01:00.470 --> 01:02.220
+remove an invalid owner
+
+01:02.230 --> 01:04.430
+or mark a reminder as resolved.
+
+01:04.440 --> 01:05.520
+Working in groups,
+
+01:05.530 --> 01:08.490
+students examine the extension’s
+existing behavior,
+
+01:08.500 --> 01:10.390
+identify the parts of the code affected
+
+01:10.400 --> 01:12.080
+by their assigned changes,
+
+01:12.090 --> 01:14.550
+and implement the requested features.
+
+01:14.560 --> 01:15.510
+Through this work,
+
+01:15.520 --> 01:18.140
+students learn to analyze
+change requirements,
+
+01:18.150 --> 01:21.880
+modify an existing codebase while
+preserving its functionality,
+
+01:21.890 --> 01:25.200
+and use automated tests
+and checks within VS Code
+
+01:25.210 --> 01:27.000
+to detect regressions.
+
+01:27.010 --> 01:29.220
+They also review one another’s changes
+
+01:29.230 --> 01:32.760
+and demonstrate how their implementation
+meets the requirements.
+
+01:32.770 --> 01:34.890
+VS Code is a brownfield project
+
+01:34.900 --> 01:37.840
+in software maintenance
+and extension development.
+
+01:37.850 --> 01:39.350
+It takes six to eight weeks
+
+01:39.360 --> 01:41.340
+and has high technical complexity.

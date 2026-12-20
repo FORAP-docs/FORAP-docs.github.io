@@ -1,0 +1,138 @@
+WEBVTT
+
+00:00.750 --> 00:03.810
+Moodle is an open-source
+learning management system
+
+00:03.820 --> 00:06.010
+used by schools and universities.
+
+00:06.020 --> 00:08.970
+In this project,
+students work as software maintainers
+
+00:08.980 --> 00:10.550
+to improve existing features
+
+00:10.560 --> 00:12.130
+and add new ones.
+
+00:12.140 --> 00:14.050
+The project includes seven independent
+
+00:14.060 --> 00:17.130
+software change tasks
+of varying difficulty.
+
+00:17.140 --> 00:18.120
+One is low,
+
+00:18.130 --> 00:18.940
+three are medium,
+
+00:18.950 --> 00:20.680
+and three are high.
+
+00:20.690 --> 00:22.370
+For the low-difficulty task,
+
+00:22.380 --> 00:24.470
+students change Moodle’s default setting
+
+00:24.480 --> 00:26.050
+so visitors must log in
+
+00:26.060 --> 00:28.800
+to view the homepage and course listings.
+
+00:28.810 --> 00:31.590
+One medium-difficulty task asks students
+
+00:31.600 --> 00:33.090
+to add a progress bar
+
+00:33.100 --> 00:34.390
+to each course card
+
+00:34.400 --> 00:37.710
+where Moodle already displays
+a completion percentage.
+
+00:37.720 --> 00:39.890
+One high-difficulty task involves
+
+00:39.900 --> 00:41.880
+building a bulk enrollment tool
+
+00:41.890 --> 00:44.120
+so administrators can preview a roster
+
+00:44.130 --> 00:47.410
+and enroll users in
+several courses at once.
+
+00:47.420 --> 00:48.970
+For each assigned task,
+
+00:48.980 --> 00:52.020
+students first examine how
+Moodle currently works.
+
+00:52.030 --> 00:54.600
+They locate the code
+responsible for that behavior
+
+00:54.610 --> 00:55.980
+and analyze which other parts
+
+00:55.990 --> 00:58.320
+of the system the change could affect.
+
+00:58.330 --> 00:59.930
+Students learn to implement changes
+
+00:59.940 --> 01:03.410
+using Moodle’s existing
+architecture and APIs.
+
+01:03.420 --> 01:05.270
+Where useful, they refactor the code
+
+01:05.280 --> 01:07.450
+to make it easier to modify.
+
+01:07.460 --> 01:10.150
+They design and run tests
+to verify the change,
+
+01:10.160 --> 01:12.390
+check how Moodle handles invalid input,
+
+01:12.400 --> 01:15.170
+and make sure related
+features still work.
+
+01:15.180 --> 01:17.270
+They also extend automated tests
+
+01:17.280 --> 01:18.880
+and use code coverage reports
+
+01:18.890 --> 01:21.170
+to identify gaps in testing.
+
+01:21.180 --> 01:22.880
+Moodle is a brownfield project
+
+01:22.890 --> 01:24.960
+that takes eight to twelve weeks.
+
+01:24.970 --> 01:27.530
+Its overall technical complexity is high,
+
+01:27.540 --> 01:29.250
+and it covers software maintenance
+
+01:29.260 --> 01:32.190
+and web development for
+learning management systems.

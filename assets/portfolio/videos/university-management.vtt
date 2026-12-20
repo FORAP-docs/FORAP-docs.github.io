@@ -1,0 +1,143 @@
+WEBVTT
+
+00:00.750 --> 00:02.950
+In the University Management project,
+
+00:02.960 --> 00:04.150
+students work in groups
+
+00:04.160 --> 00:05.460
+to build a web application
+
+00:05.470 --> 00:08.600
+around an existing university database.
+
+00:08.610 --> 00:09.890
+The database already contains
+
+00:09.900 --> 00:12.750
+faculty, course and enrollment records.
+
+00:12.760 --> 00:15.160
+Students extend it
+to record each professor’s
+
+00:15.170 --> 00:16.820
+research funding and publications
+
+00:16.830 --> 00:18.300
+by semester and year,
+
+00:18.310 --> 00:21.680
+while preserving the existing
+relationships between tables.
+
+00:21.690 --> 00:24.050
+Students implement sign-in and sign-out,
+
+00:24.060 --> 00:25.220
+along with six features
+
+00:25.230 --> 00:27.730
+organized around three user roles.
+
+00:27.740 --> 00:29.850
+Administrators can sort
+the professor roster
+
+00:29.860 --> 00:32.830
+by name, department or salary.
+
+00:32.840 --> 00:34.150
+They can view the minimum,
+
+00:34.160 --> 00:35.780
+maximum and average salary
+
+00:35.790 --> 00:37.670
+for each department.
+
+00:37.680 --> 00:40.370
+Administrators can also review
+a professor’s performance
+
+00:40.380 --> 00:42.240
+for a selected term.
+
+00:42.250 --> 00:44.710
+The report shows the number
+of sections taught,
+
+00:44.720 --> 00:46.820
+the number of distinct students taught,
+
+00:46.830 --> 00:48.270
+research funding secured
+
+00:48.280 --> 00:49.790
+and papers published.
+
+00:49.800 --> 00:52.540
+A student who takes two sections
+with the same professor
+
+00:52.550 --> 00:55.010
+counts only once in that report.
+
+00:55.020 --> 00:57.180
+Professors can see
+each section they teach
+
+00:57.190 --> 00:58.880
+and its enrollment count.
+
+00:58.890 --> 01:00.260
+They can view enrollment lists
+
+01:00.270 --> 01:02.390
+only for their own sections.
+
+01:02.400 --> 01:03.720
+Users signed in as students
+
+01:03.730 --> 01:05.820
+can browse all sections
+a department offers
+
+01:05.830 --> 01:07.110
+in a selected term,
+
+01:07.120 --> 01:09.840
+including those with no enrollments.
+
+01:09.850 --> 01:10.730
+Through this work,
+
+01:10.740 --> 01:14.080
+students learn to write queries
+that join and summarize records,
+
+01:14.090 --> 01:15.360
+build dynamic web pages
+
+01:15.370 --> 01:17.890
+and enforce role-based access control.
+
+01:17.900 --> 01:19.670
+They also document the system’s design
+
+01:19.680 --> 01:22.030
+and demonstrate how it works.
+
+01:22.040 --> 01:24.340
+University Management
+is a brownfield project
+
+01:24.350 --> 01:26.660
+in databases and web development.
+
+01:26.670 --> 01:28.170
+It takes four to six weeks
+
+01:28.180 --> 01:30.190
+and has medium technical complexity.
