@@ -48,6 +48,7 @@
 
   <!-- Custom Styles -->
   <link rel="stylesheet" href="css/styles.min.css?v=53">
+  <link rel="stylesheet" href="css/portfolio-video.css?v=2">
 
   <!-- ====================================================================
        Carbon Design System - Web Components v2 (IBM Official CDN)
@@ -151,24 +152,33 @@
      ==================================================================== -->
 <section id="example" class="page-section">
   <div class="page-hero">
-    <div class="content-wrapper">
-      <h1 class="section-title">
-        <svg class="section-icon" viewBox="0 0 32 32">
-          <path d="M16 2a14 14 0 1014 14A14 14 0 0016 2zm0 26a12 12 0 1112-12 12 12 0 01-12 12z" />
-          <path
-            d="M16 8a3 3 0 110 6 3 3 0 010-6zm-7 14c.2-4.1 2.9-6 7-6s6.8 1.9 7 6h-2c-.2-2.8-1.8-4-5-4s-4.8 1.2-5 4z" />
+    <div class="content-wrapper example-intro">
+      <div>
+        <h1 class="section-title">
+          <svg class="section-icon" viewBox="0 0 32 32">
+            <path d="M16 2a14 14 0 1014 14A14 14 0 0016 2zm0 26a12 12 0 1112-12 12 12 0 01-12 12z" />
+            <path
+              d="M16 8a3 3 0 110 6 3 3 0 010-6zm-7 14c.2-4.1 2.9-6 7-6s6.8 1.9 7 6h-2c-.2-2.8-1.8-4-5-4s-4.8 1.2-5 4z" />
+          </svg>
+          <span>Illustrative Example: Touchalytics Project</span>
+        </h1>
+        <p class="section-description">
+          This project asks students to build an Android authentication application that uses swipe behavior as a
+          biometric signal, stores interaction data in cloud storage, and processes it with a Python-based machine learning backend.
+        </p>
+        <p class="example-materials-note">
+          Selected Touchalytics package materials are available as external examples. Links open in a new tab.
+        </p>
+      </div>
+      <button class="example-preview" type="button" data-video="touchalytics" data-video-title="Touchalytics"
+        aria-haspopup="dialog" aria-label="Play introduction to Touchalytics, 1 minute 36 seconds">
+        <img src="assets/portfolio/videos/touchalytics.png" width="1920" height="1080" alt="">
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="24" fill="currentColor"/>
+          <path d="M19 14.5 34 24 19 33.5Z" fill="white"/>
         </svg>
-        Illustrative Example: Touchalytics Project
-      </h1>
-      <p class="section-description">
-        This project asks students to build an Android authentication application that uses swipe behavior as a
-        biometric signal, stores interaction data in cloud storage, and processes it with a Python-based machine
-        learning
-        backend.
-      </p>
-      <p class="example-materials-note">
-        Selected Touchalytics package materials are available as external examples. Links open in a new tab.
-      </p>
+        <span aria-hidden="true">1:36</span>
+      </button>
     </div>
   </div>
 
@@ -804,8 +814,29 @@
     </div>
   </footer>
 
+  <dialog class="portfolio-video" aria-labelledby="video-title">
+    <div class="portfolio-video__bar">
+      <h2 id="video-title"></h2>
+      <label>
+        <span>Quality</span>
+        <select aria-label="Video quality">
+          <option value="4k">4K</option>
+          <option value="1080p">1080p</option>
+        </select>
+      </label>
+      <button type="button" aria-label="Close video" autofocus>
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M3 3l14 14M17 3L3 17" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+      </button>
+    </div>
+    <video controls playsinline preload="none" aria-labelledby="video-title"></video>
+    <p role="status" hidden>This video could not load. Try the other quality setting.</p>
+  </dialog>
+
   <!-- Scripts -->
   <script src="js/main.js?v=28"></script>
+  <script src="js/portfolio-video.js?v=2"></script>
   <script data-goatcounter="https://forap.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 

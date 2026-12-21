@@ -1,4 +1,4 @@
-// Keep one player for the entire grid. Only load media for the chosen card.
+// Share one player per page and load media only when a visitor requests it.
 (() => {
   const dialog = document.querySelector('.portfolio-video');
   const title = dialog.querySelector('h2');
@@ -17,11 +17,11 @@
     if (playing) video.play().catch(() => { /* The native controls remain available. */ });
   }
 
-  document.querySelectorAll('.portfolio-watch').forEach(button => {
+  document.querySelectorAll('button[data-video]').forEach(button => {
     button.addEventListener('click', () => {
       opener = button;
       base = 'assets/portfolio/videos/' + button.dataset.video;
-      title.textContent = button.closest('article').querySelector('h4').textContent;
+      title.textContent = button.dataset.videoTitle || button.closest('article').querySelector('h4').textContent;
       video.poster = base + '.png';
       const captions = document.createElement('track');
       captions.kind = 'captions';
@@ -31,6 +31,9 @@
       video.append(captions);
       loadEdition();
       dialog.showModal();
+      if (button.matches('.example-preview')) {
+        video.play().catch(() => { /* Native controls remain available. */ });
+      }
     });
   });
 

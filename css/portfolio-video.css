@@ -1,3 +1,74 @@
+.page-hero > .example-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: var(--spacing-06);
+}
+
+.example-intro .section-title {
+  text-wrap: balance;
+  align-items: flex-start;
+}
+
+.example-intro .section-icon {
+  margin-top: .22em;
+}
+
+.example-preview {
+  position: relative;
+  width: min(100%, 36rem);
+  padding: 0;
+  border: 0;
+  background: white;
+  cursor: pointer;
+  justify-self: center;
+}
+
+.example-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Keep the play control in the space between the poster title and phone. */
+.example-preview svg {
+  position: absolute;
+  left: 55%;
+  top: 40%;
+  transform: translate(-50%, -50%);
+  width: 12%;
+  color: var(--cds-interactive);
+  filter: drop-shadow(0 2px 4px rgb(0 0 0 / 18%));
+}
+
+.example-preview:hover svg,
+.example-preview:focus-visible svg {
+  color: var(--cds-link-primary-hover);
+}
+
+.example-preview:focus-visible {
+  outline: 3px solid #78a9ff;
+  outline-offset: 4px;
+}
+
+.example-preview span {
+  position: absolute;
+  bottom: .625rem;
+  right: .625rem;
+  background: rgb(22 22 22 / 90%);
+  color: white;
+  padding: .125rem .375rem;
+  font: 600 .875rem/1.4 var(--cds-font-family);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (min-width: 51rem) {
+  .page-hero > .example-intro {
+    grid-template-columns: 1.05fr 1fr;
+    gap: 4%;
+  }
+}
+
 .portfolio-card__body {
   align-self: stretch;
 }
