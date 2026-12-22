@@ -48,6 +48,7 @@ document.querySelectorAll('.framework-map button[aria-controls]').forEach(button
 (()=>{
   const terms=document.querySelectorAll('.fm-term');
   if(!terms.length) return;
+  const hoverDelay=450;
   let active, tip, timer, pinned=false;
   function dismiss(){
     clearTimeout(timer);
@@ -102,10 +103,16 @@ document.querySelectorAll('.framework-map button[aria-controls]').forEach(button
     // Keep the popup outside the diagram's responsive layout container.
     document.body.append(definition);
     term.addEventListener('pointerenter',e=>{
-      if(e.pointerType==='mouse' && !pinned) show(term);
+      if(e.pointerType!=='mouse' || pinned) return;
+      clearTimeout(timer);
+      if(active===term) return;
+      dismiss();
+      timer=setTimeout(()=>show(term),hoverDelay);
     });
     term.addEventListener('pointerleave',e=>{
-      if(e.pointerType==='mouse' && active===term) leave();
+      if(e.pointerType!=='mouse') return;
+      if(active===term) leave();
+      else if(!active) clearTimeout(timer);
     });
     definition.addEventListener('pointerenter',()=>clearTimeout(timer));
     definition.addEventListener('pointerleave',leave);
