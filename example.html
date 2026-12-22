@@ -26,17 +26,17 @@
   <meta property="og:description"
     content="FORAP organizes reusable and adaptable computing project-based learning projects through guiding principles, project attributes, support packages, guidance for applying the framework, examples, and a project portfolio.">
   <meta property="og:url" content="https://forap-docs.github.io/example.html">
-  <meta property="og:image" content="https://forap-docs.github.io/assets/forap-architecture-overview.png">
+  <meta property="og:image" content="https://forap-docs.github.io/assets/forap-architecture.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt"
-    content="FORAP architecture diagram showing guiding principles, support packages, project attributes, and project portfolio">
+    content="FORAP architecture with Support Packages at the top, Project Attributes in the middle, and Guiding Principles at the base">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Illustrative Example - FORAP">
   <meta name="twitter:description" content="FORAP organizes reusable and adaptable computing project-based learning projects through guiding principles, project attributes, support packages, guidance for applying the framework, examples, and a project portfolio.">
-  <meta name="twitter:image" content="https://forap-docs.github.io/assets/forap-architecture-overview.png">
-  <meta name="twitter:image:alt" content="FORAP architecture diagram showing guiding principles, support packages, project attributes, and project portfolio">
+  <meta name="twitter:image" content="https://forap-docs.github.io/assets/forap-architecture.png">
+  <meta name="twitter:image:alt" content="FORAP architecture with Support Packages at the top, Project Attributes in the middle, and Guiding Principles at the base">
 
   <!-- IBM Plex Sans Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -57,6 +57,7 @@
     src="https://1.www.s81c.com/common/carbon/web-components/tag/v2/latest/ui-shell.min.js"></script>
   <script type="module" src="https://1.www.s81c.com/common/carbon/web-components/tag/v2/latest/tile.min.js"></script>
   <script type="module" src="https://1.www.s81c.com/common/carbon/web-components/tag/v2/latest/tag.min.js"></script>
+  <link rel="stylesheet" href="css/framework.css?v=1">
 </head>
 
 <body>
@@ -163,11 +164,9 @@
           <span>Illustrative Example: Touchalytics Project</span>
         </h1>
         <p class="section-description">
-          This project asks students to build an Android authentication application that uses swipe behavior as a
-          biometric signal, stores interaction data in cloud storage, and processes it with a Python-based machine learning backend.
-        </p>
+          In Touchalytics, students investigate whether swipe patterns can help verify who is using an unlocked phone. They build an Android application, collect swipe data with participants’ consent, and evaluate a machine learning model on new swipes.</p>
         <p class="example-materials-note">
-          Selected Touchalytics package materials are available as external examples. Links open in a new tab.
+          Selected teaching materials below open in a new tab.
         </p>
       </div>
       <button class="example-preview" type="button" data-video="touchalytics" data-video-title="Touchalytics"
@@ -182,8 +181,8 @@
     </div>
   </div>
 
-  <div class="content-wrapper">
-    <h3 class="subsection-title">
+<nav class="jump" aria-label="Touchalytics sections"><div class="content-wrapper"><a href="#project-attributes">Project attributes</a><a href="#instructor-support">Instructor support</a><a href="#student-support">Student support</a><a href="#assessment">Assessment</a><a href="#design-goals">Design goals</a></div></nav><div class="content-wrapper">
+    <h3 id="project-attributes" class="subsection-title">
       <svg class="subsection-icon" viewBox="0 0 32 32">
         <path d="M26 30H6a2 2 0 01-2-2V6a2 2 0 012-2h20a2 2 0 012 2v22a2 2 0 01-2 2zM6 6v22h20V6z" />
         <path d="M10 11h12v2H10zM10 16h12v2H10zM10 21h8v2h-8z" />
@@ -215,7 +214,7 @@
         </div>
         <div class="tile-body">Medium-to-large project, typically 6-8 weeks with staged milestones, giving teams enough
           scope to divide responsibilities across mobile, cloud, backend, and machine learning work.</div>
-        <cds-tag type="cool-gray" size="sm" class="bottom-right-tag">Multi-week</cds-tag>
+        <cds-tag type="cool-gray" size="sm" class="bottom-right-tag">6-8 weeks</cds-tag>
       </cds-tile>
 
       <cds-tile>
@@ -236,7 +235,7 @@
           <svg class="tile-icon" viewBox="0 0 32 32" width="24" height="24" aria-hidden="true">
             <path d="M16 2l12 7v14l-12 7L4 23V9zm0 2.3L6 10v12l10 5.8L26 22V10z" />
           </svg>
-          <span class="tile-label">Domain / Discipline</span>
+          <span class="tile-label">Domains / Disciplines</span>
         </div>
         <div class="tile-body">Mobile Computing, Behavioral Biometrics, and Machine Learning</div>
         <cds-tag type="blue" size="sm" class="bottom-right-tag">Interdisciplinary</cds-tag>
@@ -308,7 +307,7 @@
       </cds-tile>
     </div>
 
-    <h3 class="subsection-title" style="margin-top: var(--spacing-10);">
+    <h3 id="instructor-support" class="subsection-title" style="margin-top: var(--spacing-10);">
       <svg class="subsection-icon" viewBox="0 0 32 32">
         <path
           d="M26 30h-2v-5a5 5 0 00-5-5h-6a5 5 0 00-5 5v5H6v-5a7 7 0 017-7h6a7 7 0 017 7zM16 4a5 5 0 11-5 5 5 5 0 015-5m0-2a7 7 0 107 7 7 7 0 00-7-7z" />
@@ -330,12 +329,7 @@
           <span class="tile-label">Project Overview</span>
         </div>
         <div class="tile-body">
-          A written and video project overview introduces the project package, project attributes, learning objectives,
-          required student skills, task structure, task scaffolding, and guidance for when and how to use the project.
-          For Touchalytics, these skills include Android development, Firebase/cloud database use, Python backend
-          development, and introductory machine learning. The overview also describes possible variations, such as
-          changing the programming language, cloud provider, or biometric signal.
-        </div>
+          The overview describes the learning objectives, prerequisite skills, project tasks, and options for adapting Touchalytics to a course.</div>
         <a class="tile-material-link" href="https://docs.google.com/document/d/1eCaWBqCYvy9-jNM6qEmRpsiiMmXlqdPOD8kuLVTWtn0/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
           Open project overview
           <svg viewBox="0 0 32 32" aria-hidden="true">
@@ -372,12 +366,7 @@
           <span class="tile-label">Instructor Notes</span>
         </div>
         <div class="tile-body">
-          Deployment notes document the project file structure, four project tasks, support resources, sample grading,
-          common student challenges, team check-ins, setup support, Git use, Android gesture detection, Firebase
-          integration, backend development, machine learning preparation, end-of-project reflection, and materials that
-          may need updates when Python versions, machine learning libraries, Android Studio, Android SDKs, Firebase
-          settings, or setup workflows change.
-        </div>
+          The notes cover team check-ins, common student difficulties, grading, and updates to the Android, cloud storage, and machine learning environments.</div>
         <a class="tile-material-link" href="https://docs.google.com/document/d/1Qy3oeZ8OsZk1SOdSUq-IASAJeEspss97QYOJSMx_onw/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
           Open instructor notes
           <svg viewBox="0 0 32 32" aria-hidden="true">
@@ -406,7 +395,7 @@
 
     </div>
 
-    <h3 class="subsection-title" style="margin-top: var(--spacing-10);">
+    <h3 id="student-support" class="subsection-title" style="margin-top: var(--spacing-10);">
       <svg class="subsection-icon" viewBox="0 0 32 32">
         <path
           d="M30 30h-2v-5a5 5 0 00-5-5v-2a7 7 0 017 7zm-8-14a5 5 0 10-5-5 5 5 0 005 5zm0-8a3 3 0 11-3 3 3 3 0 013-3zM16 30H4v-5a7 7 0 017-7h6a7 7 0 017 7v5h-2v-5a5 5 0 00-5-5h-6a5 5 0 00-5 5v5h10z" />
@@ -506,7 +495,7 @@
       </cds-tile>
     </div>
 
-    <h3 class="subsection-title" style="margin-top: var(--spacing-10);">
+    <h3 id="assessment" class="subsection-title" style="margin-top: var(--spacing-10);">
       <svg class="subsection-icon" viewBox="0 0 32 32">
         <path d="M14 20.18l-3.59-3.59L9 18l5 5 9-9-1.41-1.42L14 20.18z" />
         <path
@@ -596,7 +585,7 @@
       </cds-tile>
     </div>
 
-    <h3 class="subsection-title" style="margin-top: var(--spacing-10);">
+    <h3 id="design-goals" class="subsection-title" style="margin-top: var(--spacing-10);">
       <svg class="subsection-icon" viewBox="0 0 32 32">
         <path d="M6 4h20v4H6zM6 14h20v4H6zM6 24h20v4H6z" />
       </svg>
@@ -806,9 +795,14 @@
       </section>
     </div>
 
+    <details class="content-wrapper cite" id="citation">
+      <summary>Cite this website</summary>
+      <p>FORAP. <i>Framework for Organizing Reusable and Adaptable PjBL Projects.</i> https://forap-docs.github.io/</p>
+      <a href="forap.bib" download>Download BibTeX ↓</a>
+    </details>
     <div class="site-footer__meta">
       <div class="content-wrapper site-footer__meta-inner">
-        <p>Last updated: June 2026</p>
+        <p>Last updated: December 2026</p>
         <p>Copyright &copy; 2026 FORAP</p>
       </div>
     </div>
@@ -837,6 +831,7 @@
   <!-- Scripts -->
   <script src="js/main.js?v=28"></script>
   <script src="js/portfolio-video.js?v=2"></script>
+  <script src="js/framework.js?v=1"></script>
   <script data-goatcounter="https://forap.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 

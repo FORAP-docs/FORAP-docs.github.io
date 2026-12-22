@@ -26,17 +26,17 @@
   <meta property="og:description"
     content="FORAP organizes reusable and adaptable computing project-based learning projects through guiding principles, project attributes, support packages, guidance for applying the framework, examples, and a project portfolio.">
   <meta property="og:url" content="https://forap-docs.github.io/portfolio.html">
-  <meta property="og:image" content="https://forap-docs.github.io/assets/forap-architecture-overview.png">
+  <meta property="og:image" content="https://forap-docs.github.io/assets/forap-architecture.png">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt"
-    content="FORAP architecture diagram showing guiding principles, support packages, project attributes, and project portfolio">
+    content="FORAP architecture with Support Packages at the top, Project Attributes in the middle, and Guiding Principles at the base">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Project Portfolio - FORAP">
   <meta name="twitter:description" content="FORAP organizes reusable and adaptable computing project-based learning projects through guiding principles, project attributes, support packages, guidance for applying the framework, examples, and a project portfolio.">
-  <meta name="twitter:image" content="https://forap-docs.github.io/assets/forap-architecture-overview.png">
-  <meta name="twitter:image:alt" content="FORAP architecture diagram showing guiding principles, support packages, project attributes, and project portfolio">
+  <meta name="twitter:image" content="https://forap-docs.github.io/assets/forap-architecture.png">
+  <meta name="twitter:image:alt" content="FORAP architecture with Support Packages at the top, Project Attributes in the middle, and Guiding Principles at the base">
 
   <!-- IBM Plex Sans Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,7 +48,7 @@
 
   <!-- Custom Styles -->
   <link rel="stylesheet" href="css/styles.min.css?v=53">
-  <link rel="stylesheet" href="css/portfolio-video.css">
+  <link rel="stylesheet" href="css/portfolio-video.css?v=2">
 
   <!-- ====================================================================
        Carbon Design System - Web Components v2 (IBM Official CDN)
@@ -56,6 +56,7 @@
   <script type="module"
     src="https://1.www.s81c.com/common/carbon/web-components/tag/v2/latest/ui-shell.min.js"></script>
   <script type="module" src="https://1.www.s81c.com/common/carbon/web-components/tag/v2/latest/tag.min.js"></script>
+  <link rel="stylesheet" href="css/framework.css?v=1">
 </head>
 
 <body>
@@ -160,29 +161,24 @@
         Project Portfolio
       </h1>
       <p class="section-description">
-        The Project Portfolio is intended to become a centralized place where computing instructors can find, compare,
-        adapt, and share FORAP-based projects. We already have a collection of packaged projects; the next step is
-        turning that collection into a public platform for discovery and contribution.
-      </p>
+        Explore 14 computing projects organized using FORAP. Select a video to see what students do, then compare project types, durations, technical complexity, and domains.</p>
     </div>
   </div>
 
   <div class="content-wrapper portfolio-examples">
-    <div class="portfolio-examples__header">
-      <h3>Projects in the portfolio</h3>
-      <p>
-        The portfolio brings together a diverse set of reusable projects across multiple computing areas, codebase
-        contexts, difficulty levels, and durations.
-      </p>
-    </div>
-
     <div class="portfolio-card-grid">
-      <article class="portfolio-card">
-        <figure class="portfolio-card__image">
-          <img src="assets/portfolio/icons/breached.svg" alt="Data breach security icon">
-        </figure>
+      <article id="breached" class="portfolio-card">
+        <button class="example-preview project-preview" type="button" data-video="breached" data-video-title="Breached!"
+          aria-label="Play Breached! introduction, 1:31" aria-haspopup="dialog">
+          <img class="project-still" src="assets/portfolio/previews/breached.png" alt="" width="1152" height="648" loading="eager" decoding="async">
+          <img class="project-mark" src="assets/portfolio/icons/breached.svg" alt="" width="30" height="30">
+          <span class="project-play" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 1.5 14 8 3.5 14.5Z" fill="currentColor"/></svg>
+            1:31
+          </span>
+        </button>
         <div class="portfolio-card__body">
-          <h4>Breached!</h4>
+          <h3>Breached!</h3>
           <p class="portfolio-card__competency">
             Design a solution for securing personal data by applying concepts of hashing.
           </p>
@@ -192,19 +188,21 @@
             <cds-tag type="cyan" size="sm">Low</cds-tag>
             <cds-tag type="teal" size="sm">Security, Databases, Web</cds-tag>
           </div>
-          <button class="portfolio-watch" type="button" data-video="breached"
-            aria-haspopup="dialog" aria-label="Watch introduction to Breached!, 1:31">
-            <span>Watch introduction</span> <span class="portfolio-watch__time">1:31</span>
-          </button>
         </div>
       </article>
 
-      <article class="portfolio-card">
-        <figure class="portfolio-card__image">
-          <img src="assets/portfolio/icons/web-authentication-system.svg" alt="Web authentication security icon">
-        </figure>
+      <article id="web-authentication-system" class="portfolio-card">
+        <button class="example-preview project-preview" type="button" data-video="web-authentication-system" data-video-title="Web Authentication System"
+          aria-label="Play Web Authentication System introduction, 1:26" aria-haspopup="dialog">
+          <img class="project-still" src="assets/portfolio/previews/web-authentication-system.png" alt="" width="1152" height="648" loading="eager" decoding="async">
+          <img class="project-mark" src="assets/portfolio/icons/web-authentication-system.svg" alt="" width="30" height="30">
+          <span class="project-play" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 1.5 14 8 3.5 14.5Z" fill="currentColor"/></svg>
+            1:26
+          </span>
+        </button>
         <div class="portfolio-card__body">
-          <h4>Web Authentication System</h4>
+          <h3>Web Authentication System</h3>
           <p class="portfolio-card__competency">
             Implement core user authentication features including registration, login, secure password storage, and
             session management.
@@ -215,19 +213,21 @@
             <cds-tag type="cyan" size="sm">Low</cds-tag>
             <cds-tag type="teal" size="sm">Security, Web</cds-tag>
           </div>
-          <button class="portfolio-watch" type="button" data-video="web-authentication-system"
-            aria-haspopup="dialog" aria-label="Watch introduction to Web Authentication System, 1:26">
-            <span>Watch introduction</span> <span class="portfolio-watch__time">1:26</span>
-          </button>
         </div>
       </article>
 
-      <article class="portfolio-card">
-        <figure class="portfolio-card__image">
-          <img src="assets/portfolio/icons/oauth.svg" alt="OAuth logo">
-        </figure>
+      <article id="oauth" class="portfolio-card">
+        <button class="example-preview project-preview" type="button" data-video="oauth" data-video-title="Authentication &amp; Authorization (OAuth)"
+          aria-label="Play Authentication &amp; Authorization (OAuth) introduction, 1:32" aria-haspopup="dialog">
+          <img class="project-still" src="assets/portfolio/previews/oauth.png" alt="" width="1152" height="648" loading="lazy" decoding="async">
+          <img class="project-mark" src="assets/portfolio/icons/oauth.svg" alt="" width="30" height="30">
+          <span class="project-play" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 1.5 14 8 3.5 14.5Z" fill="currentColor"/></svg>
+            1:32
+          </span>
+        </button>
         <div class="portfolio-card__body">
-          <h4>Authentication &amp; Authorization (OAuth)</h4>
+          <h3>Authentication &amp; Authorization (OAuth)</h3>
           <p class="portfolio-card__competency">
             Implement an OAuth 2.0/OIDC workflow by building a client, integrating with an external provider, and
             creating a custom provider.
@@ -238,19 +238,21 @@
             <cds-tag type="purple" size="sm">Medium</cds-tag>
             <cds-tag type="teal" size="sm">Security, Web</cds-tag>
           </div>
-          <button class="portfolio-watch" type="button" data-video="oauth"
-            aria-haspopup="dialog" aria-label="Watch introduction to Authentication &amp; Authorization (OAuth), 1:32">
-            <span>Watch introduction</span> <span class="portfolio-watch__time">1:32</span>
-          </button>
         </div>
       </article>
 
-      <article class="portfolio-card">
-        <figure class="portfolio-card__image">
-          <img src="assets/portfolio/icons/touchalytics.svg" alt="Fingerprint biometric icon">
-        </figure>
+      <article id="touchalytics" class="portfolio-card">
+        <button class="example-preview project-preview" type="button" data-video="touchalytics" data-video-title="Touchalytics"
+          aria-label="Play Touchalytics introduction, 1:36" aria-haspopup="dialog">
+          <img class="project-still" src="assets/portfolio/previews/touchalytics.png" alt="" width="1152" height="648" loading="lazy" decoding="async">
+          <img class="project-mark" src="assets/portfolio/icons/touchalytics.svg" alt="" width="30" height="30">
+          <span class="project-play" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 1.5 14 8 3.5 14.5Z" fill="currentColor"/></svg>
+            1:36
+          </span>
+        </button>
         <div class="portfolio-card__body">
-          <h4>Touchalytics</h4>
+          <h3><a href="example.html" aria-label="Touchalytics illustrative example">Touchalytics <span aria-hidden="true">→</span></a></h3>
           <p class="portfolio-card__competency">
             Apply machine learning to behavioral data classification for mobile authentication.
           </p>
@@ -260,19 +262,21 @@
             <cds-tag type="red" size="sm">High</cds-tag>
             <cds-tag type="teal" size="sm">Biometrics, ML, Mobile</cds-tag>
           </div>
-          <button class="portfolio-watch" type="button" data-video="touchalytics"
-            aria-haspopup="dialog" aria-label="Watch introduction to Touchalytics, 1:36">
-            <span>Watch introduction</span> <span class="portfolio-watch__time">1:36</span>
-          </button>
         </div>
       </article>
 
-      <article class="portfolio-card">
-        <figure class="portfolio-card__image">
-          <img src="assets/portfolio/icons/distributed-tic-tac-toe.svg" alt="Tic-tac-toe grid icon">
-        </figure>
+      <article id="distributed-tic-tac-toe" class="portfolio-card">
+        <button class="example-preview project-preview" type="button" data-video="distributed-tic-tac-toe" data-video-title="Distributed Tic-Tac-Toe"
+          aria-label="Play Distributed Tic-Tac-Toe introduction, 1:39" aria-haspopup="dialog">
+          <img class="project-still" src="assets/portfolio/previews/distributed-tic-tac-toe.png" alt="" width="1152" height="648" loading="lazy" decoding="async">
+          <img class="project-mark" src="assets/portfolio/icons/distributed-tic-tac-toe.svg" alt="" width="30" height="30">
+          <span class="project-play" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 1.5 14 8 3.5 14.5Z" fill="currentColor"/></svg>
+            1:39
+          </span>
+        </button>
         <div class="portfolio-card__body">
-          <h4>Distributed Tic-Tac-Toe</h4>
+          <h3>Distributed Tic-Tac-Toe</h3>
           <p class="portfolio-card__competency">
             Design a client-server Tic-Tac-Toe game for mobile devices using socket programming and multithreading.
           </p>
@@ -282,19 +286,21 @@
             <cds-tag type="purple" size="sm">Medium</cds-tag>
             <cds-tag type="teal" size="sm">Distributed Systems, Mobile</cds-tag>
           </div>
-          <button class="portfolio-watch" type="button" data-video="distributed-tic-tac-toe"
-            aria-haspopup="dialog" aria-label="Watch introduction to Distributed Tic-Tac-Toe, 1:39">
-            <span>Watch introduction</span> <span class="portfolio-watch__time">1:39</span>
-          </button>
         </div>
       </article>
 
-      <article class="portfolio-card">
-        <figure class="portfolio-card__image">
-          <img src="assets/portfolio/icons/gpu.svg" alt="GPU computing icon">
-        </figure>
+      <article id="gpu" class="portfolio-card">
+        <button class="example-preview project-preview" type="button" data-video="gpu" data-video-title="GPU"
+          aria-label="Play GPU introduction, 1:31" aria-haspopup="dialog">
+          <img class="project-still" src="assets/portfolio/previews/gpu.png" alt="" width="1152" height="648" loading="lazy" decoding="async">
+          <img class="project-mark" src="assets/portfolio/icons/gpu.svg" alt="" width="30" height="30">
+          <span class="project-play" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 1.5 14 8 3.5 14.5Z" fill="currentColor"/></svg>
+            1:31
+          </span>
+        </button>
         <div class="portfolio-card__body">
-          <h4>GPU</h4>
+          <h3>GPU</h3>
           <p class="portfolio-card__competency">
             Implement and evaluate GPU-based parallel processing for large-scale image manipulation.
           </p>
@@ -304,19 +310,21 @@
             <cds-tag type="purple" size="sm">Medium</cds-tag>
             <cds-tag type="teal" size="sm">Parallel Computing</cds-tag>
           </div>
-          <button class="portfolio-watch" type="button" data-video="gpu"
-            aria-haspopup="dialog" aria-label="Watch introduction to GPU, 1:31">
-            <span>Watch introduction</span> <span class="portfolio-watch__time">1:31</span>
-          </button>
         </div>
       </article>
 
-      <article class="portfolio-card">
-        <figure class="portfolio-card__image">
-          <img class="portfolio-card__logo" src="assets/portfolio/icons/mango.png" alt="Mango by Radix IoT logo">
-        </figure>
+      <article id="mango" class="portfolio-card">
+        <button class="example-preview project-preview" type="button" data-video="mango" data-video-title="Mango"
+          aria-label="Play Mango introduction, 1:30" aria-haspopup="dialog">
+          <img class="project-still" src="assets/portfolio/previews/mango.png" alt="" width="1152" height="648" loading="lazy" decoding="async">
+          <img class="project-mark" src="assets/portfolio/icons/mango.png" alt="" width="30" height="30">
+          <span class="project-play" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 1.5 14 8 3.5 14.5Z" fill="currentColor"/></svg>
+            1:30
+          </span>
+        </button>
         <div class="portfolio-card__body">
-          <h4>Mango</h4>
+          <h3>Mango</h3>
           <p class="portfolio-card__competency">
             Apply the software change process to modify and improve an open-source system.
           </p>
@@ -326,19 +334,21 @@
             <cds-tag type="purple" size="sm">Medium</cds-tag>
             <cds-tag type="teal" size="sm">Maintenance, Web</cds-tag>
           </div>
-          <button class="portfolio-watch" type="button" data-video="mango"
-            aria-haspopup="dialog" aria-label="Watch introduction to Mango, 1:30">
-            <span>Watch introduction</span> <span class="portfolio-watch__time">1:30</span>
-          </button>
         </div>
       </article>
 
-      <article class="portfolio-card">
-        <figure class="portfolio-card__image">
-          <img src="assets/portfolio/icons/moodle.svg" alt="Moodle icon">
-        </figure>
+      <article id="moodle" class="portfolio-card">
+        <button class="example-preview project-preview" type="button" data-video="moodle" data-video-title="Moodle"
+          aria-label="Play Moodle introduction, 1:35" aria-haspopup="dialog">
+          <img class="project-still" src="assets/portfolio/previews/moodle.png" alt="" width="1152" height="648" loading="lazy" decoding="async">
+          <img class="project-mark" src="assets/portfolio/icons/moodle.svg" alt="" width="30" height="30">
+          <span class="project-play" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 1.5 14 8 3.5 14.5Z" fill="currentColor"/></svg>
+            1:35
+          </span>
+        </button>
         <div class="portfolio-card__body">
-          <h4>Moodle</h4>
+          <h3>Moodle</h3>
           <p class="portfolio-card__competency">
             Apply refactoring, testing, and impact analysis to modify and extend an open-source system.
           </p>
@@ -348,19 +358,21 @@
             <cds-tag type="red" size="sm">High</cds-tag>
             <cds-tag type="teal" size="sm">Maintenance, Web, LMS</cds-tag>
           </div>
-          <button class="portfolio-watch" type="button" data-video="moodle"
-            aria-haspopup="dialog" aria-label="Watch introduction to Moodle, 1:35">
-            <span>Watch introduction</span> <span class="portfolio-watch__time">1:35</span>
-          </button>
         </div>
       </article>
 
-      <article class="portfolio-card">
-        <figure class="portfolio-card__image">
-          <img src="assets/portfolio/icons/rsa.svg" alt="Cryptography key icon">
-        </figure>
+      <article id="rsa" class="portfolio-card">
+        <button class="example-preview project-preview" type="button" data-video="rsa" data-video-title="RSA"
+          aria-label="Play RSA introduction, 1:27" aria-haspopup="dialog">
+          <img class="project-still" src="assets/portfolio/previews/rsa.png" alt="" width="1152" height="648" loading="lazy" decoding="async">
+          <img class="project-mark" src="assets/portfolio/icons/rsa.svg" alt="" width="30" height="30">
+          <span class="project-play" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 1.5 14 8 3.5 14.5Z" fill="currentColor"/></svg>
+            1:27
+          </span>
+        </button>
         <div class="portfolio-card__body">
-          <h4>RSA</h4>
+          <h3>RSA</h3>
           <p class="portfolio-card__competency">
             Implement and test RSA encryption and decryption, then debug a faulty RSA implementation.
           </p>
@@ -370,19 +382,21 @@
             <cds-tag type="cyan" size="sm">Low</cds-tag>
             <cds-tag type="teal" size="sm">Cryptography</cds-tag>
           </div>
-          <button class="portfolio-watch" type="button" data-video="rsa"
-            aria-haspopup="dialog" aria-label="Watch introduction to RSA, 1:27">
-            <span>Watch introduction</span> <span class="portfolio-watch__time">1:27</span>
-          </button>
         </div>
       </article>
 
-      <article class="portfolio-card">
-        <figure class="portfolio-card__image">
-          <img src="assets/portfolio/icons/soteria.svg" alt="Identity shield icon">
-        </figure>
+      <article id="soteria" class="portfolio-card">
+        <button class="example-preview project-preview" type="button" data-video="soteria" data-video-title="Soteria"
+          aria-label="Play Soteria introduction, 1:33" aria-haspopup="dialog">
+          <img class="project-still" src="assets/portfolio/previews/soteria.png" alt="" width="1152" height="648" loading="lazy" decoding="async">
+          <img class="project-mark" src="assets/portfolio/icons/soteria.svg" alt="" width="30" height="30">
+          <span class="project-play" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 1.5 14 8 3.5 14.5Z" fill="currentColor"/></svg>
+            1:33
+          </span>
+        </button>
         <div class="portfolio-card__body">
-          <h4>Soteria</h4>
+          <h3>Soteria</h3>
           <p class="portfolio-card__competency">
             Identify and modify existing code based on feature descriptions and new requirements.
           </p>
@@ -392,19 +406,21 @@
             <cds-tag type="purple" size="sm">Medium</cds-tag>
             <cds-tag type="teal" size="sm">Web, Biometrics</cds-tag>
           </div>
-          <button class="portfolio-watch" type="button" data-video="soteria"
-            aria-haspopup="dialog" aria-label="Watch introduction to Soteria, 1:33">
-            <span>Watch introduction</span> <span class="portfolio-watch__time">1:33</span>
-          </button>
         </div>
       </article>
 
-      <article class="portfolio-card">
-        <figure class="portfolio-card__image">
-          <img src="assets/portfolio/icons/university-management.svg" alt="University management icon">
-        </figure>
+      <article id="university-management" class="portfolio-card">
+        <button class="example-preview project-preview" type="button" data-video="university-management" data-video-title="University Management"
+          aria-label="Play University Management introduction, 1:33" aria-haspopup="dialog">
+          <img class="project-still" src="assets/portfolio/previews/university-management.png" alt="" width="1152" height="648" loading="lazy" decoding="async">
+          <img class="project-mark" src="assets/portfolio/icons/university-management.svg" alt="" width="30" height="30">
+          <span class="project-play" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 1.5 14 8 3.5 14.5Z" fill="currentColor"/></svg>
+            1:33
+          </span>
+        </button>
         <div class="portfolio-card__body">
-          <h4>University Management</h4>
+          <h3>University Management</h3>
           <p class="portfolio-card__competency">
             Develop a web system that uses and extends an existing database on course enrollment and faculty.
           </p>
@@ -414,19 +430,21 @@
             <cds-tag type="purple" size="sm">Medium</cds-tag>
             <cds-tag type="teal" size="sm">Databases, Web</cds-tag>
           </div>
-          <button class="portfolio-watch" type="button" data-video="university-management"
-            aria-haspopup="dialog" aria-label="Watch introduction to University Management, 1:33">
-            <span>Watch introduction</span> <span class="portfolio-watch__time">1:33</span>
-          </button>
         </div>
       </article>
 
-      <article class="portfolio-card">
-        <figure class="portfolio-card__image">
-          <img src="assets/portfolio/icons/vs-code.svg" alt="Visual Studio Code icon">
-        </figure>
+      <article id="vs-code" class="portfolio-card">
+        <button class="example-preview project-preview" type="button" data-video="vs-code" data-video-title="VS Code"
+          aria-label="Play VS Code introduction, 1:44" aria-haspopup="dialog">
+          <img class="project-still" src="assets/portfolio/previews/vs-code.png" alt="" width="1152" height="648" loading="lazy" decoding="async">
+          <img class="project-mark" src="assets/portfolio/icons/vs-code.svg" alt="" width="30" height="30">
+          <span class="project-play" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 1.5 14 8 3.5 14.5Z" fill="currentColor"/></svg>
+            1:44
+          </span>
+        </button>
         <div class="portfolio-card__body">
-          <h4>VS Code</h4>
+          <h3>VS Code</h3>
           <p class="portfolio-card__competency">
             Modify and extend an existing codebase by implementing specified enhancements.
           </p>
@@ -436,19 +454,21 @@
             <cds-tag type="red" size="sm">High</cds-tag>
             <cds-tag type="teal" size="sm">Maintenance, Extension</cds-tag>
           </div>
-          <button class="portfolio-watch" type="button" data-video="vs-code"
-            aria-haspopup="dialog" aria-label="Watch introduction to VS Code, 1:44">
-            <span>Watch introduction</span> <span class="portfolio-watch__time">1:44</span>
-          </button>
         </div>
       </article>
 
-      <article class="portfolio-card">
-        <figure class="portfolio-card__image">
-          <img src="assets/portfolio/icons/web-server.svg" alt="Web server icon">
-        </figure>
+      <article id="web-server" class="portfolio-card">
+        <button class="example-preview project-preview" type="button" data-video="web-server" data-video-title="Web Server"
+          aria-label="Play Web Server introduction, 1:40" aria-haspopup="dialog">
+          <img class="project-still" src="assets/portfolio/previews/web-server.png" alt="" width="1152" height="648" loading="lazy" decoding="async">
+          <img class="project-mark" src="assets/portfolio/icons/web-server.svg" alt="" width="30" height="30">
+          <span class="project-play" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 1.5 14 8 3.5 14.5Z" fill="currentColor"/></svg>
+            1:40
+          </span>
+        </button>
         <div class="portfolio-card__body">
-          <h4>Web Server</h4>
+          <h3>Web Server</h3>
           <p class="portfolio-card__competency">
             Design and implement a web server that supports core request-handling functionality.
           </p>
@@ -458,19 +478,21 @@
             <cds-tag type="purple" size="sm">Medium</cds-tag>
             <cds-tag type="teal" size="sm">Systems</cds-tag>
           </div>
-          <button class="portfolio-watch" type="button" data-video="web-server"
-            aria-haspopup="dialog" aria-label="Watch introduction to Web Server, 1:40">
-            <span>Watch introduction</span> <span class="portfolio-watch__time">1:40</span>
-          </button>
         </div>
       </article>
 
-      <article class="portfolio-card">
-        <figure class="portfolio-card__image">
-          <img src="assets/portfolio/icons/xfig.svg" alt="Vector graphics icon">
-        </figure>
+      <article id="xfig" class="portfolio-card">
+        <button class="example-preview project-preview" type="button" data-video="xfig" data-video-title="Xfig"
+          aria-label="Play Xfig introduction, 1:54" aria-haspopup="dialog">
+          <img class="project-still" src="assets/portfolio/previews/xfig.png" alt="" width="1152" height="648" loading="lazy" decoding="async">
+          <img class="project-mark" src="assets/portfolio/icons/xfig.svg" alt="" width="30" height="30">
+          <span class="project-play" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="16" height="16"><path d="M3.5 1.5 14 8 3.5 14.5Z" fill="currentColor"/></svg>
+            1:54
+          </span>
+        </button>
         <div class="portfolio-card__body">
-          <h4>Xfig</h4>
+          <h3>Xfig</h3>
           <p class="portfolio-card__competency">
             Modify and extend an existing software system by implementing specified enhancements and fixes.
           </p>
@@ -480,10 +502,6 @@
             <cds-tag type="red" size="sm">High</cds-tag>
             <cds-tag type="teal" size="sm">Legacy System, Graphics</cds-tag>
           </div>
-          <button class="portfolio-watch" type="button" data-video="xfig"
-            aria-haspopup="dialog" aria-label="Watch introduction to Xfig, 1:54">
-            <span>Watch introduction</span> <span class="portfolio-watch__time">1:54</span>
-          </button>
         </div>
       </article>
     </div>
@@ -557,9 +575,14 @@
       </section>
     </div>
 
+    <details class="content-wrapper cite" id="citation">
+      <summary>Cite this website</summary>
+      <p>FORAP. <i>Framework for Organizing Reusable and Adaptable PjBL Projects.</i> https://forap-docs.github.io/</p>
+      <a href="forap.bib" download>Download BibTeX ↓</a>
+    </details>
     <div class="site-footer__meta">
       <div class="content-wrapper site-footer__meta-inner">
-        <p>Last updated: June 2026</p>
+        <p>Last updated: December 2026</p>
         <p>Copyright &copy; 2026 FORAP</p>
       </div>
     </div>
@@ -587,7 +610,8 @@
 
   <!-- Scripts -->
   <script src="js/main.js?v=28"></script>
-  <script src="js/portfolio-video.js"></script>
+  <script src="js/portfolio-video.js?v=2"></script>
+  <script src="js/framework.js?v=1"></script>
   <script data-goatcounter="https://forap.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 

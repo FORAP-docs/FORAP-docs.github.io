@@ -3,43 +3,43 @@
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://forap-docs.github.io/</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <image:image>
-      <image:loc>https://forap-docs.github.io/assets/forap-architecture-overview.png</image:loc>
+      <image:loc>https://forap-docs.github.io/assets/forap-architecture.png</image:loc>
       <image:title>FORAP architecture overview</image:title>
-      <image:caption>FORAP architecture diagram showing guiding principles, support packages, project attributes, and project portfolio.</image:caption>
+      <image:caption>FORAP architecture with Support Packages at the top, Project Attributes in the middle, and Guiding Principles at the base.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://forap-docs.github.io/purpose.html</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://forap-docs.github.io/principles.html</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://forap-docs.github.io/attributes.html</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://forap-docs.github.io/architecture.html</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://forap-docs.github.io/support.html</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://forap-docs.github.io/steps.html</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://forap-docs.github.io/example.html</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://forap-docs.github.io/portfolio.html</loc>
-    <lastmod>2026-06-29</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
 </urlset>
